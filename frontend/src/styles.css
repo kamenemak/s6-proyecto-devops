@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; background: #f4f6f8; color: #1f2933; margin: 0; }
+main { max-width: 720px; margin: 2rem auto; background: #fff; padding: 1.5rem; border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+th, td { text-align: left; padding: .5rem; border-bottom: 1px solid #d9e2ec; }
+select { margin-left: .5rem; }
+.estado { font-weight: 600; }
+.ok { color: #0b7a43; }
+.error { color: #b42318; }
+.nota { font-size: .85rem; color: #627d98; }

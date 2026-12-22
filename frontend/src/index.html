@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de documentos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Catálogo de documentos</h1>
+    <p id="estado" class="estado">Consultando estado del servicio…</p>
+    <label for="categoria">Categoría</label>
+    <select id="categoria"><option value="">Todas</option></select>
+    <table>
+      <thead><tr><th>Documento</th><th>Categoría</th><th>Versión vigente</th></tr></thead>
+      <tbody id="filas"></tbody>
+    </table>
+    <p class="nota">Datos simulados con fines académicos.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
