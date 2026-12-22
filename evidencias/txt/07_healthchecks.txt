@@ -1,0 +1,5 @@
+$ docker inspect --format '{{.Name}}: {{.State.Health.Status}} (fallos: {{.State.Health.FailingStreak}})' s6-proyecto-devops-api-1 s6-proyecto-devops-frontend-1
+/s6-proyecto-devops-api-1: healthy (fallos: 0)
+/s6-proyecto-devops-frontend-1: healthy (fallos: 0)
+[codigo de salida: 0]
+

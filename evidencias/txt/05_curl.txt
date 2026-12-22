@@ -1,0 +1,22 @@
+$ curl -sS -i http://localhost:8090/health
+HTTP/1.1 200 OK
+Server: nginx/1.31.11
+Date: Tue, 22 Dec 2026 00:29:01 GMT
+Content-Type: application/json
+Content-Length: 52
+Connection: keep-alive
+
+{"entorno":"local","status":"ok","version":"1.0.0"}
+[codigo de salida: 0]
+
+$ curl -sS -i http://localhost:8090/api/documentos
+HTTP/1.1 200 OK
+Server: nginx/1.31.11
+Date: Tue, 22 Dec 2026 00:29:01 GMT
+Content-Type: application/json
+Content-Length: 506
+Connection: keep-alive
+
+{"documentos":[{"categoria":"Procedimientos","id":1,"titulo":"Procedimiento de compras","version":"2.1"},{"categoria":"Formularios","id":2,"titulo":"Solicitud de permiso administrativo","version":"1.4"},{"categoria":"Reglamentos","id":3,"titulo":"Reglamento interno de archivo","version":"3.0"},{"categoria":"Instructivos","id":4,"titulo":"Instructivo de correo institucional","version":"1.0"},{"categoria":"Formularios","id":5,"titulo":"Formulario de solicitud de materiales","version":"1.2"}],"total":5}
+[codigo de salida: 0]
+

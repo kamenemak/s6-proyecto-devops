@@ -1,0 +1,10 @@
+*   ff4b6d2 (HEAD -> main, origin/main, origin/HEAD) Merge pull request #1: pipeline de integración continua
+|\  
+| * b8ede86 (origin/feature/pipeline-ci, feature/pipeline-ci) fix(test): corrige el total esperado de Formularios (2 documentos)
+| * 5aeab1a test(api): ajusta el total esperado al filtrar por Formularios
+| * e6c8765 ci: agrega pipeline validar, build, test y deploy simulado
+|/  
+* 6c08f3d infra: define servicios, red interna y healthchecks con Docker Compose
+* 18cff26 feat(frontend): interfaz del catálogo servida por Nginx con proxy a la API
+* e1ab005 feat(api): API Flask del catálogo con /health, /api/documentos y pruebas
+* 53df17d docs: agrega README, .env.example y exclusiones de Git

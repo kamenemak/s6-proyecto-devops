@@ -1,0 +1,11 @@
+$ docker compose exec -T api python -m unittest discover -s tests -v
+test_documentos (test_app.CatalogoTest.test_documentos) ... ok
+test_filtro_por_categoria (test_app.CatalogoTest.test_filtro_por_categoria) ... ok
+test_health (test_app.CatalogoTest.test_health) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.019s
+
+OK
+[codigo de salida: 0]
+

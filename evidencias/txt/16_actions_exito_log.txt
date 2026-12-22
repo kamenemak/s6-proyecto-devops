@@ -1,0 +1,1146 @@
+validar	Set up job	﻿2026-12-22T00:38:25.3782959Z Current runner version: '2.338.2'
+validar	Set up job	2026-12-22T00:38:25.3809434Z ##[group]Runner Image Provisioner
+validar	Set up job	2026-12-22T00:38:25.3810502Z Hosted Compute Agent
+validar	Set up job	2026-12-22T00:38:25.3811097Z Version: 20261207.648
+validar	Set up job	2026-12-22T00:38:25.3812106Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+validar	Set up job	2026-12-22T00:38:25.3812944Z Build Date: 2026-12-07T12:11:09Z
+validar	Set up job	2026-12-22T00:38:25.3813635Z Worker ID: {4b3c2c56-8fae-4a28-96aa-9b820fac8038}
+validar	Set up job	2026-12-22T00:38:25.3814425Z Region: westcentralus
+validar	Set up job	2026-12-22T00:38:25.3815004Z Cloud: Azure
+validar	Set up job	2026-12-22T00:38:25.3815523Z ##[endgroup]
+validar	Set up job	2026-12-22T00:38:25.3817125Z ##[group]Operating System
+validar	Set up job	2026-12-22T00:38:25.3817852Z Ubuntu
+validar	Set up job	2026-12-22T00:38:25.3818431Z 26.04.1
+validar	Set up job	2026-12-22T00:38:25.3818959Z LTS
+validar	Set up job	2026-12-22T00:38:25.3819459Z ##[endgroup]
+validar	Set up job	2026-12-22T00:38:25.3820043Z ##[group]Runner Image
+validar	Set up job	2026-12-22T00:38:25.3820636Z Image: ubuntu-26.04
+validar	Set up job	2026-12-22T00:38:25.3821220Z Version: 20261214.36.1
+validar	Set up job	2026-12-22T00:38:25.3822658Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+validar	Set up job	2026-12-22T00:38:25.3824478Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+validar	Set up job	2026-12-22T00:38:25.3825489Z ##[endgroup]
+validar	Set up job	2026-12-22T00:38:25.3826640Z ##[group]GITHUB_TOKEN Permissions
+validar	Set up job	2026-12-22T00:38:25.3828512Z Contents: read
+validar	Set up job	2026-12-22T00:38:25.3829109Z Metadata: read
+validar	Set up job	2026-12-22T00:38:25.3829758Z ##[endgroup]
+validar	Set up job	2026-12-22T00:38:25.3832640Z Secret source: Actions
+validar	Set up job	2026-12-22T00:38:25.3833752Z Cache mode: write
+validar	Set up job	2026-12-22T00:38:25.3834673Z Prepare workflow directory
+validar	Set up job	2026-12-22T00:38:25.4229020Z Prepare all required actions
+validar	Set up job	2026-12-22T00:38:25.4298076Z Getting action download info
+validar	Set up job	2026-12-22T00:38:25.7812895Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+validar	Set up job	2026-12-22T00:38:25.9922416Z Complete job name: validar
+validar	Run actions/checkout@v4	﻿2026-12-22T00:38:26.0806207Z ##[group]Run actions/checkout@v4
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0807176Z with:
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0807671Z   repository: kamenemak/s6-proyecto-devops
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0812087Z   token: ***
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0812537Z   ssh-strict: true
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0812989Z   ssh-user: git
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0813601Z   persist-credentials: true
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0814162Z   clean: true
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0814636Z   sparse-checkout-cone-mode: true
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0815174Z   fetch-depth: 1
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0815622Z   fetch-tags: false
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0816078Z   show-progress: true
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0816534Z   lfs: false
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0816953Z   submodules: false
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0817406Z   set-safe-directory: true
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0817923Z   allow-unsafe-pr-checkout: false
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.0818735Z ##[endgroup]
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.1879709Z Syncing repository: kamenemak/s6-proyecto-devops
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.1883273Z ##[group]Getting Git version info
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.1884828Z Working directory is '/home/runner/work/s6-proyecto-devops/s6-proyecto-devops'
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.1887061Z [command]/usr/bin/git version
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.1888039Z git version 2.56.1
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.1905403Z ##[endgroup]
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.1929880Z Temporarily overriding HOME='/home/runner/work/_temp/bd41b941-8aef-407f-8ea5-0c7454685394' before making global git config changes
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.1932819Z Adding repository directory to the temporary git global config as a safe directory
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.1937124Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/s6-proyecto-devops/s6-proyecto-devops
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2026670Z Deleting the contents of '/home/runner/work/s6-proyecto-devops/s6-proyecto-devops'
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2030016Z ##[group]Initializing the repository
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2037088Z [command]/usr/bin/git init /home/runner/work/s6-proyecto-devops/s6-proyecto-devops
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2154582Z hint: Using 'master' as the name for the initial branch. This default branch name
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2156837Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2158745Z hint: to use in all of your new repositories, which will suppress this warning,
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2160636Z hint: call:
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2161796Z hint:
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2162970Z hint: 	git config --global init.defaultBranch <name>
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2164198Z hint:
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2165326Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2167188Z hint: 'development'. The just-created branch can be renamed via this command:
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2168650Z hint:
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2169553Z hint: 	git branch -m <name>
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2170607Z hint:
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2172047Z hint: Disable this message with "git config set advice.defaultBranchName false"
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2174250Z Initialized empty Git repository in /home/runner/work/s6-proyecto-devops/s6-proyecto-devops/.git/
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2178215Z [command]/usr/bin/git remote add origin https://github.com/kamenemak/s6-proyecto-devops
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2237227Z ##[endgroup]
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2238828Z ##[group]Disabling automatic garbage collection
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2241946Z [command]/usr/bin/git config --local gc.auto 0
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2301310Z ##[endgroup]
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2302607Z ##[group]Setting up auth
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2320717Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2363037Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2863187Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.2905742Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.3189869Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.3228369Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.3531059Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.3578323Z ##[endgroup]
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.3579243Z ##[group]Fetching the repository
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.3588772Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +439d0a87d9b7c66392525e78bba838a0aec56b1e:refs/remotes/pull/1/merge
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6397201Z From https://github.com/kamenemak/s6-proyecto-devops
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6399224Z  * [new ref]         439d0a87d9b7c66392525e78bba838a0aec56b1e -> pull/1/merge
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6404464Z ##[endgroup]
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6405702Z ##[group]Determining the checkout info
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6407776Z ##[endgroup]
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6416120Z [command]/usr/bin/git sparse-checkout disable
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6477339Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6517108Z ##[group]Checking out the ref
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6520778Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/1/merge
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6585613Z Note: switching to 'refs/remotes/pull/1/merge'.
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6586129Z 
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6586567Z You are in 'detached HEAD' state. You can look around, make experimental
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6587490Z changes and commit them, and you can discard any commits you make in this
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6588395Z state without impacting any branches by switching back to a branch.
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6588920Z 
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6589275Z If you want to create a new branch to retain commits you create, you may
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6590137Z do so (now or later) by using -c with the switch command. Example:
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6590694Z 
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6590916Z   git switch -c <new-branch-name>
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6591267Z 
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6592185Z Or undo this operation with:
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6592534Z 
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6592806Z   git switch -
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6593264Z 
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6593987Z Turn off this advice by setting config variable advice.detachedHead to false
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6595086Z 
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6596241Z HEAD is now at 439d0a8 Merge b8ede86c4312a27ec1079c1aba39ecc6a965f019 into 6c08f3d984c93f593a7296dee690652997982d9e
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6599597Z ##[endgroup]
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6653920Z [command]/usr/bin/git log -1 --format=%H
+validar	Run actions/checkout@v4	2026-12-22T00:38:26.6683128Z 439d0a87d9b7c66392525e78bba838a0aec56b1e
+validar	Verificar que no se versione .env	﻿2026-12-22T00:38:26.6923590Z ##[group]Run test -z "$(git ls-files .env)"
+validar	Verificar que no se versione .env	2026-12-22T00:38:26.6924335Z ^[[36;1mtest -z "$(git ls-files .env)"^[[0m
+validar	Verificar que no se versione .env	2026-12-22T00:38:26.6965375Z shell: /usr/bin/bash -e {0}
+validar	Verificar que no se versione .env	2026-12-22T00:38:26.6965953Z ##[endgroup]
+validar	Validar compose.yaml	﻿2026-12-22T00:38:26.7119711Z ##[group]Run docker compose config
+validar	Validar compose.yaml	2026-12-22T00:38:26.7120366Z ^[[36;1mdocker compose config^[[0m
+validar	Validar compose.yaml	2026-12-22T00:38:26.7155986Z shell: /usr/bin/bash -e {0}
+validar	Validar compose.yaml	2026-12-22T00:38:26.7156545Z ##[endgroup]
+validar	Validar compose.yaml	2026-12-22T00:38:26.9503156Z name: s6-proyecto-devops
+validar	Validar compose.yaml	2026-12-22T00:38:26.9504517Z services:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9505409Z   api:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9505963Z     build:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9506748Z       context: /home/runner/work/s6-proyecto-devops/s6-proyecto-devops/api
+validar	Validar compose.yaml	2026-12-22T00:38:26.9507713Z       dockerfile: Dockerfile
+validar	Validar compose.yaml	2026-12-22T00:38:26.9508335Z     environment:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9508871Z       APP_ENV: local
+validar	Validar compose.yaml	2026-12-22T00:38:26.9509453Z       APP_VERSION: 1.0.0
+validar	Validar compose.yaml	2026-12-22T00:38:26.9510018Z     expose:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9510523Z       - "5000"
+validar	Validar compose.yaml	2026-12-22T00:38:26.9510957Z     healthcheck:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9511375Z       test:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9512243Z         - CMD
+validar	Validar compose.yaml	2026-12-22T00:38:26.9512932Z         - python
+validar	Validar compose.yaml	2026-12-22T00:38:26.9513620Z         - -c
+validar	Validar compose.yaml	2026-12-22T00:38:26.9514739Z         - import urllib.request; urllib.request.urlopen('http://127.0.0.1:5000/health')
+validar	Validar compose.yaml	2026-12-22T00:38:26.9516180Z       timeout: 3s
+validar	Validar compose.yaml	2026-12-22T00:38:26.9516890Z       interval: 10s
+validar	Validar compose.yaml	2026-12-22T00:38:26.9517588Z       retries: 3
+validar	Validar compose.yaml	2026-12-22T00:38:26.9518304Z     image: catalogo-api:1.0.0
+validar	Validar compose.yaml	2026-12-22T00:38:26.9519101Z     networks:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9519767Z       interna: null
+validar	Validar compose.yaml	2026-12-22T00:38:26.9520497Z     restart: unless-stopped
+validar	Validar compose.yaml	2026-12-22T00:38:26.9521328Z     security_opt:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9522182Z       - no-new-privileges:true
+validar	Validar compose.yaml	2026-12-22T00:38:26.9522974Z   frontend:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9523614Z     build:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9524615Z       context: /home/runner/work/s6-proyecto-devops/s6-proyecto-devops/frontend
+validar	Validar compose.yaml	2026-12-22T00:38:26.9525950Z       dockerfile: Dockerfile
+validar	Validar compose.yaml	2026-12-22T00:38:26.9526767Z     depends_on:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9527462Z       api:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9528157Z         condition: service_healthy
+validar	Validar compose.yaml	2026-12-22T00:38:26.9529017Z         required: true
+validar	Validar compose.yaml	2026-12-22T00:38:26.9529836Z     healthcheck:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9530501Z       test:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9531143Z         - CMD
+validar	Validar compose.yaml	2026-12-22T00:38:26.9531914Z         - wget
+validar	Validar compose.yaml	2026-12-22T00:38:26.9532359Z         - -q
+validar	Validar compose.yaml	2026-12-22T00:38:26.9532926Z         - --spider
+validar	Validar compose.yaml	2026-12-22T00:38:26.9533508Z         - http://127.0.0.1/
+validar	Validar compose.yaml	2026-12-22T00:38:26.9534014Z       timeout: 3s
+validar	Validar compose.yaml	2026-12-22T00:38:26.9534595Z       interval: 10s
+validar	Validar compose.yaml	2026-12-22T00:38:26.9535156Z       retries: 3
+validar	Validar compose.yaml	2026-12-22T00:38:26.9535625Z     image: catalogo-frontend:1.0.0
+validar	Validar compose.yaml	2026-12-22T00:38:26.9536272Z     networks:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9536829Z       interna: null
+validar	Validar compose.yaml	2026-12-22T00:38:26.9537561Z     ports:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9617400Z       - mode: ingress
+validar	Validar compose.yaml	2026-12-22T00:38:26.9618347Z         target: 80
+validar	Validar compose.yaml	2026-12-22T00:38:26.9619171Z         published: "8080"
+validar	Validar compose.yaml	2026-12-22T00:38:26.9620124Z         protocol: tcp
+validar	Validar compose.yaml	2026-12-22T00:38:26.9621077Z     restart: unless-stopped
+validar	Validar compose.yaml	2026-12-22T00:38:26.9622306Z     security_opt:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9623143Z       - no-new-privileges:true
+validar	Validar compose.yaml	2026-12-22T00:38:26.9624051Z     volumes:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9624896Z       - type: bind
+validar	Validar compose.yaml	2026-12-22T00:38:26.9626070Z         source: /home/runner/work/s6-proyecto-devops/s6-proyecto-devops/config/nginx.conf
+validar	Validar compose.yaml	2026-12-22T00:38:26.9628025Z         target: /etc/nginx/conf.d/default.conf
+validar	Validar compose.yaml	2026-12-22T00:38:26.9629063Z         read_only: true
+validar	Validar compose.yaml	2026-12-22T00:38:26.9629892Z         bind: {}
+validar	Validar compose.yaml	2026-12-22T00:38:26.9630666Z networks:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9631360Z   interna:
+validar	Validar compose.yaml	2026-12-22T00:38:26.9632335Z     name: s6-proyecto-devops_interna
+validar	Validar compose.yaml	2026-12-22T00:38:26.9633263Z     driver: bridge
+validar	Post Run actions/checkout@v4	﻿2026-12-22T00:38:26.9789124Z Post job cleanup.
+validar	Post Run actions/checkout@v4	2026-12-22T00:38:27.0711806Z [command]/usr/bin/git version
+validar	Post Run actions/checkout@v4	2026-12-22T00:38:27.0760464Z git version 2.56.1
+validar	Post Run actions/checkout@v4	2026-12-22T00:38:27.0806565Z Temporarily overriding HOME='/home/runner/work/_temp/f9156aab-e178-4988-9302-b11d17c00d0b' before making global git config changes
+validar	Post Run actions/checkout@v4	2026-12-22T00:38:27.0808531Z Adding repository directory to the temporary git global config as a safe directory
+validar	Post Run actions/checkout@v4	2026-12-22T00:38:27.0812960Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/s6-proyecto-devops/s6-proyecto-devops
+validar	Post Run actions/checkout@v4	2026-12-22T00:38:27.0860348Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+validar	Post Run actions/checkout@v4	2026-12-22T00:38:27.0902783Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+validar	Post Run actions/checkout@v4	2026-12-22T00:38:27.1269889Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+validar	Post Run actions/checkout@v4	2026-12-22T00:38:27.1296672Z http.https://github.com/.extraheader
+validar	Post Run actions/checkout@v4	2026-12-22T00:38:27.1310412Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+validar	Post Run actions/checkout@v4	2026-12-22T00:38:27.1394035Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+validar	Post Run actions/checkout@v4	2026-12-22T00:38:27.1860124Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+validar	Post Run actions/checkout@v4	2026-12-22T00:38:27.1921093Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+validar	Complete job	﻿2026-12-22T00:38:27.2355729Z Cleaning up orphan processes
+validar	Complete job	2026-12-22T00:38:27.2967182Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+build	Set up job	﻿2026-12-22T00:38:35.4893781Z Current runner version: '2.338.2'
+build	Set up job	2026-12-22T00:38:35.4915568Z ##[group]Runner Image Provisioner
+build	Set up job	2026-12-22T00:38:35.4916253Z Hosted Compute Agent
+build	Set up job	2026-12-22T00:38:35.4916775Z Version: 20261207.648
+build	Set up job	2026-12-22T00:38:35.4917327Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+build	Set up job	2026-12-22T00:38:35.4917904Z Build Date: 2026-12-07T12:11:09Z
+build	Set up job	2026-12-22T00:38:35.4918536Z Worker ID: {4088ddb2-dc89-4390-aad2-8dbc3ce0b1e8}
+build	Set up job	2026-12-22T00:38:35.4919248Z Region: eastus2
+build	Set up job	2026-12-22T00:38:35.4919726Z Cloud: Azure
+build	Set up job	2026-12-22T00:38:35.4921000Z ##[endgroup]
+build	Set up job	2026-12-22T00:38:35.4922630Z ##[group]Operating System
+build	Set up job	2026-12-22T00:38:35.4923377Z Ubuntu
+build	Set up job	2026-12-22T00:38:35.4923927Z 26.04.1
+build	Set up job	2026-12-22T00:38:35.4924479Z LTS
+build	Set up job	2026-12-22T00:38:35.4925165Z ##[endgroup]
+build	Set up job	2026-12-22T00:38:35.4925800Z ##[group]Runner Image
+build	Set up job	2026-12-22T00:38:35.4926563Z Image: ubuntu-26.04
+build	Set up job	2026-12-22T00:38:35.4927193Z Version: 20261214.36.1
+build	Set up job	2026-12-22T00:38:35.4928407Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+build	Set up job	2026-12-22T00:38:35.4930675Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+build	Set up job	2026-12-22T00:38:35.4931922Z ##[endgroup]
+build	Set up job	2026-12-22T00:38:35.4933171Z ##[group]GITHUB_TOKEN Permissions
+build	Set up job	2026-12-22T00:38:35.4935516Z Contents: read
+build	Set up job	2026-12-22T00:38:35.4936239Z Metadata: read
+build	Set up job	2026-12-22T00:38:35.4936876Z ##[endgroup]
+build	Set up job	2026-12-22T00:38:35.4939380Z Secret source: Actions
+build	Set up job	2026-12-22T00:38:35.4940460Z Cache mode: write
+build	Set up job	2026-12-22T00:38:35.4941565Z Prepare workflow directory
+build	Set up job	2026-12-22T00:38:35.5311894Z Prepare all required actions
+build	Set up job	2026-12-22T00:38:35.5396410Z Getting action download info
+build	Set up job	2026-12-22T00:38:35.7683033Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build	Set up job	2026-12-22T00:38:36.2807562Z Complete job name: build
+build	Run actions/checkout@v4	﻿2026-12-22T00:38:36.3488312Z ##[group]Run actions/checkout@v4
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3489120Z with:
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3489501Z   repository: kamenemak/s6-proyecto-devops
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3492517Z   token: ***
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3492873Z   ssh-strict: true
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3493239Z   ssh-user: git
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3493594Z   persist-credentials: true
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3493988Z   clean: true
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3494345Z   sparse-checkout-cone-mode: true
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3494766Z   fetch-depth: 1
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3495110Z   fetch-tags: false
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3495478Z   show-progress: true
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3495831Z   lfs: false
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3496169Z   submodules: false
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3496535Z   set-safe-directory: true
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3496944Z   allow-unsafe-pr-checkout: false
+build	Run actions/checkout@v4	2026-12-22T00:38:36.3497529Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4341557Z Syncing repository: kamenemak/s6-proyecto-devops
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4343642Z ##[group]Getting Git version info
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4344657Z Working directory is '/home/runner/work/s6-proyecto-devops/s6-proyecto-devops'
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4684184Z [command]/usr/bin/git version
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4724357Z git version 2.56.1
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4741541Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4761096Z Temporarily overriding HOME='/home/runner/work/_temp/98239621-1185-482d-b601-625ce750fbc9' before making global git config changes
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4769843Z Adding repository directory to the temporary git global config as a safe directory
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4776382Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/s6-proyecto-devops/s6-proyecto-devops
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4824836Z Deleting the contents of '/home/runner/work/s6-proyecto-devops/s6-proyecto-devops'
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4827156Z ##[group]Initializing the repository
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4831528Z [command]/usr/bin/git init /home/runner/work/s6-proyecto-devops/s6-proyecto-devops
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4927500Z hint: Using 'master' as the name for the initial branch. This default branch name
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4928618Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4930093Z hint: to use in all of your new repositories, which will suppress this warning,
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4931144Z hint: call:
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4931607Z hint:
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4932201Z hint: 	git config --global init.defaultBranch <name>
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4932826Z hint:
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4933667Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4934942Z hint: 'development'. The just-created branch can be renamed via this command:
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4936000Z hint:
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4936616Z hint: 	git branch -m <name>
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4937387Z hint:
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4938303Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4940233Z Initialized empty Git repository in /home/runner/work/s6-proyecto-devops/s6-proyecto-devops/.git/
+build	Run actions/checkout@v4	2026-12-22T00:38:36.4948739Z [command]/usr/bin/git remote add origin https://github.com/kamenemak/s6-proyecto-devops
+build	Run actions/checkout@v4	2026-12-22T00:38:36.5619093Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-22T00:38:36.5620114Z ##[group]Disabling automatic garbage collection
+build	Run actions/checkout@v4	2026-12-22T00:38:36.5628371Z [command]/usr/bin/git config --local gc.auto 0
+build	Run actions/checkout@v4	2026-12-22T00:38:36.5657088Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-22T00:38:36.5658281Z ##[group]Setting up auth
+build	Run actions/checkout@v4	2026-12-22T00:38:36.5664256Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Run actions/checkout@v4	2026-12-22T00:38:36.5693918Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Run actions/checkout@v4	2026-12-22T00:38:36.6054489Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Run actions/checkout@v4	2026-12-22T00:38:36.6083504Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Run actions/checkout@v4	2026-12-22T00:38:36.6313739Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Run actions/checkout@v4	2026-12-22T00:38:36.6344004Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Run actions/checkout@v4	2026-12-22T00:38:36.6572495Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build	Run actions/checkout@v4	2026-12-22T00:38:36.6605565Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-22T00:38:36.6606328Z ##[group]Fetching the repository
+build	Run actions/checkout@v4	2026-12-22T00:38:36.6613200Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +439d0a87d9b7c66392525e78bba838a0aec56b1e:refs/remotes/pull/1/merge
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8563207Z From https://github.com/kamenemak/s6-proyecto-devops
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8564663Z  * [new ref]         439d0a87d9b7c66392525e78bba838a0aec56b1e -> pull/1/merge
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8574470Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8575572Z ##[group]Determining the checkout info
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8576452Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8577424Z [command]/usr/bin/git sparse-checkout disable
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8625716Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8655941Z ##[group]Checking out the ref
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8659247Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/1/merge
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8709449Z Note: switching to 'refs/remotes/pull/1/merge'.
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8710074Z 
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8710598Z You are in 'detached HEAD' state. You can look around, make experimental
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8711402Z changes and commit them, and you can discard any commits you make in this
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8712258Z state without impacting any branches by switching back to a branch.
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8712845Z 
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8713289Z If you want to create a new branch to retain commits you create, you may
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8714194Z do so (now or later) by using -c with the switch command. Example:
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8714768Z 
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8714955Z   git switch -c <new-branch-name>
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8715300Z 
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8716480Z Or undo this operation with:
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8717020Z 
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8717267Z   git switch -
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8717664Z 
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8718339Z Turn off this advice by setting config variable advice.detachedHead to false
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8719515Z 
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8720613Z HEAD is now at 439d0a8 Merge b8ede86c4312a27ec1079c1aba39ecc6a965f019 into 6c08f3d984c93f593a7296dee690652997982d9e
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8723678Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8758461Z [command]/usr/bin/git log -1 --format=%H
+build	Run actions/checkout@v4	2026-12-22T00:38:36.8779299Z 439d0a87d9b7c66392525e78bba838a0aec56b1e
+build	Construir imágenes	﻿2026-12-22T00:38:36.8982991Z ##[group]Run docker compose build
+build	Construir imágenes	2026-12-22T00:38:36.8983713Z ^[[36;1mdocker compose build^[[0m
+build	Construir imágenes	2026-12-22T00:38:36.9020607Z shell: /usr/bin/bash -e {0}
+build	Construir imágenes	2026-12-22T00:38:36.9021202Z ##[endgroup]
+build	Construir imágenes	2026-12-22T00:38:37.3644797Z  Image catalogo-frontend:1.0.0 Building 
+build	Construir imágenes	2026-12-22T00:38:37.3646034Z  Image catalogo-api:1.0.0 Building 
+build	Construir imágenes	2026-12-22T00:38:37.5003113Z #1 [internal] load local bake definitions
+build	Construir imágenes	2026-12-22T00:38:37.6507959Z #1 reading from stdin 1.09kB done
+build	Construir imágenes	2026-12-22T00:38:37.6509134Z #1 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:37.8937958Z 
+build	Construir imágenes	2026-12-22T00:38:37.8939253Z #2 [api internal] load build definition from Dockerfile
+build	Construir imágenes	2026-12-22T00:38:37.8940159Z #2 transferring dockerfile: 650B done
+build	Construir imágenes	2026-12-22T00:38:37.8940769Z #2 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:37.8940914Z 
+build	Construir imágenes	2026-12-22T00:38:37.8941088Z #3 [frontend internal] load build definition from Dockerfile
+build	Construir imágenes	2026-12-22T00:38:37.8941787Z #3 transferring dockerfile: 183B done
+build	Construir imágenes	2026-12-22T00:38:37.8942222Z #3 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:37.8942458Z 
+build	Construir imágenes	2026-12-22T00:38:37.8942690Z #4 [auth] library/nginx:pull token for registry-1.docker.io
+build	Construir imágenes	2026-12-22T00:38:37.8943268Z #4 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:37.8943408Z 
+build	Construir imágenes	2026-12-22T00:38:37.8943569Z #5 [auth] library/python:pull token for registry-1.docker.io
+build	Construir imágenes	2026-12-22T00:38:37.8943984Z #5 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:37.8944156Z 
+build	Construir imágenes	2026-12-22T00:38:37.8944393Z #6 [frontend internal] load metadata for docker.io/library/nginx:alpine
+build	Construir imágenes	2026-12-22T00:38:38.0934485Z #6 ...
+build	Construir imágenes	2026-12-22T00:38:38.0934782Z 
+build	Construir imágenes	2026-12-22T00:38:38.0935277Z #7 [api internal] load metadata for docker.io/library/python:3.12-slim
+build	Construir imágenes	2026-12-22T00:38:38.0937826Z #7 DONE 0.4s
+build	Construir imágenes	2026-12-22T00:38:38.2001816Z 
+build	Construir imágenes	2026-12-22T00:38:38.2003031Z #8 [api internal] load .dockerignore
+build	Construir imágenes	2026-12-22T00:38:38.2005024Z #8 transferring context: 64B done
+build	Construir imágenes	2026-12-22T00:38:38.2005767Z #8 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:38.2006716Z 
+build	Construir imágenes	2026-12-22T00:38:38.2007188Z #6 [frontend internal] load metadata for docker.io/library/nginx:alpine
+build	Construir imágenes	2026-12-22T00:38:38.2007806Z #6 DONE 0.4s
+build	Construir imágenes	2026-12-22T00:38:38.2007962Z 
+build	Construir imágenes	2026-12-22T00:38:38.2008220Z #9 [frontend internal] load .dockerignore
+build	Construir imágenes	2026-12-22T00:38:38.2008737Z #9 transferring context: 45B done
+build	Construir imágenes	2026-12-22T00:38:38.2009281Z #9 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:38.2009416Z 
+build	Construir imágenes	2026-12-22T00:38:38.2009560Z #10 [frontend internal] load build context
+build	Construir imágenes	2026-12-22T00:38:38.2009914Z #10 transferring context: 2.58kB done
+build	Construir imágenes	2026-12-22T00:38:38.2010228Z #10 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:38.2010418Z 
+build	Construir imágenes	2026-12-22T00:38:38.2010530Z #11 [api internal] load build context
+build	Construir imágenes	2026-12-22T00:38:38.2010853Z #11 transferring context: 2.24kB done
+build	Construir imágenes	2026-12-22T00:38:38.2011150Z #11 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:38.2011356Z 
+build	Construir imágenes	2026-12-22T00:38:38.2011896Z #12 [frontend 1/2] FROM docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+build	Construir imágenes	2026-12-22T00:38:38.2012959Z #12 resolve docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8 0.0s done
+build	Construir imágenes	2026-12-22T00:38:38.2013627Z #12 DONE 0.1s
+build	Construir imágenes	2026-12-22T00:38:38.2013768Z 
+build	Construir imágenes	2026-12-22T00:38:38.2014270Z #13 [api 1/7] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+build	Construir imágenes	2026-12-22T00:38:38.2015340Z #13 resolve docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14 0.0s done
+build	Construir imágenes	2026-12-22T00:38:38.3320789Z #13 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.0s done
+build	Construir imágenes	2026-12-22T00:38:38.3322776Z #13 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.1s done
+build	Construir imágenes	2026-12-22T00:38:38.3324114Z #13 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.2s
+build	Construir imágenes	2026-12-22T00:38:38.4816739Z #13 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 17.83MB / 29.93MB 0.2s
+build	Construir imágenes	2026-12-22T00:38:38.5852780Z #13 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s
+build	Construir imágenes	2026-12-22T00:38:38.7280671Z #13 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.4s done
+build	Construir imágenes	2026-12-22T00:38:38.7281869Z #13 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.4s done
+build	Construir imágenes	2026-12-22T00:38:38.7282530Z #13 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
+build	Construir imágenes	2026-12-22T00:38:38.9439698Z #13 ...
+build	Construir imágenes	2026-12-22T00:38:38.9439942Z 
+build	Construir imágenes	2026-12-22T00:38:38.9440495Z #12 [frontend 1/2] FROM docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+build	Construir imágenes	2026-12-22T00:38:38.9441531Z #12 sha256:2059805b74b570b36395a65a45f8a46bb7d961349e21830a7b6ed4b17b3ce684 20.51MB / 20.51MB 0.4s done
+build	Construir imágenes	2026-12-22T00:38:38.9442412Z #12 sha256:1dbf173d44d834182da9fc2e8ef156a46b9ca75783b215e6eaa7b7268b0106d2 1.40kB / 1.40kB 0.3s done
+build	Construir imágenes	2026-12-22T00:38:38.9443266Z #12 sha256:efd59dbee6cb702d814d3a51dcd15d00675045e4734b90aef6135ce7b6734449 1.21kB / 1.21kB 0.0s done
+build	Construir imágenes	2026-12-22T00:38:38.9444113Z #12 sha256:d72716520005da427f2d4eb2a1e45f3f21b701271fbcb92bbda80f68cbace716 405B / 405B 0.0s done
+build	Construir imágenes	2026-12-22T00:38:38.9444690Z #12 sha256:a9c6fa43bf1ae56f54dbccd12b96f0a67371ae28159b4ae608383c15b00bd236 629B / 629B 0.0s done
+build	Construir imágenes	2026-12-22T00:38:38.9445176Z #12 sha256:f4ebd0cf185181b4c5416519ddb686fae01a555cfb150abdf52c959722acd366 964B / 964B 0.0s done
+build	Construir imágenes	2026-12-22T00:38:38.9445727Z #12 sha256:430378e043dfc6bdc0ed06a7621ef1ab1192a95592922e1628f76e02c31b6430 4.42MB / 4.42MB 0.1s done
+build	Construir imágenes	2026-12-22T00:38:38.9446265Z #12 extracting sha256:430378e043dfc6bdc0ed06a7621ef1ab1192a95592922e1628f76e02c31b6430 0.2s done
+build	Construir imágenes	2026-12-22T00:38:38.9446699Z #12 DONE 0.8s
+build	Construir imágenes	2026-12-22T00:38:39.1621489Z 
+build	Construir imágenes	2026-12-22T00:38:39.1622831Z #12 [frontend 1/2] FROM docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+build	Construir imágenes	2026-12-22T00:38:39.1624198Z #12 extracting sha256:a9c6fa43bf1ae56f54dbccd12b96f0a67371ae28159b4ae608383c15b00bd236 0.0s done
+build	Construir imágenes	2026-12-22T00:38:39.1625170Z #12 extracting sha256:f4ebd0cf185181b4c5416519ddb686fae01a555cfb150abdf52c959722acd366 done
+build	Construir imágenes	2026-12-22T00:38:39.1625827Z #12 extracting sha256:d72716520005da427f2d4eb2a1e45f3f21b701271fbcb92bbda80f68cbace716 done
+build	Construir imágenes	2026-12-22T00:38:39.1626562Z #12 extracting sha256:efd59dbee6cb702d814d3a51dcd15d00675045e4734b90aef6135ce7b6734449 0.0s done
+build	Construir imágenes	2026-12-22T00:38:39.1627084Z #12 extracting sha256:1dbf173d44d834182da9fc2e8ef156a46b9ca75783b215e6eaa7b7268b0106d2 0.0s done
+build	Construir imágenes	2026-12-22T00:38:39.1627550Z #12 extracting sha256:2059805b74b570b36395a65a45f8a46bb7d961349e21830a7b6ed4b17b3ce684
+build	Construir imágenes	2026-12-22T00:38:39.2680695Z #12 ...
+build	Construir imágenes	2026-12-22T00:38:39.2680901Z 
+build	Construir imágenes	2026-12-22T00:38:39.2681407Z #13 [api 1/7] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+build	Construir imágenes	2026-12-22T00:38:39.2682397Z #13 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.6s done
+build	Construir imágenes	2026-12-22T00:38:39.2683014Z #13 DONE 1.1s
+build	Construir imágenes	2026-12-22T00:38:39.3964476Z 
+build	Construir imágenes	2026-12-22T00:38:39.3965456Z #12 [frontend 1/2] FROM docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+build	Construir imágenes	2026-12-22T00:38:39.3966483Z #12 extracting sha256:2059805b74b570b36395a65a45f8a46bb7d961349e21830a7b6ed4b17b3ce684 0.4s done
+build	Construir imágenes	2026-12-22T00:38:39.3967036Z #12 DONE 1.3s
+build	Construir imágenes	2026-12-22T00:38:39.3967176Z 
+build	Construir imágenes	2026-12-22T00:38:39.3967636Z #13 [api 1/7] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+build	Construir imágenes	2026-12-22T00:38:39.3970369Z #13 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
+build	Construir imágenes	2026-12-22T00:38:39.3971178Z #13 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
+build	Construir imágenes	2026-12-22T00:38:39.6934318Z #13 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.3s done
+build	Construir imágenes	2026-12-22T00:38:39.6934882Z #13 DONE 1.6s
+build	Construir imágenes	2026-12-22T00:38:39.6935026Z 
+build	Construir imágenes	2026-12-22T00:38:39.6935168Z #14 [frontend 2/2] COPY src/ /usr/share/nginx/html/
+build	Construir imágenes	2026-12-22T00:38:39.7970892Z #14 ...
+build	Construir imágenes	2026-12-22T00:38:39.7971103Z 
+build	Construir imágenes	2026-12-22T00:38:39.7971478Z #13 [api 1/7] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+build	Construir imágenes	2026-12-22T00:38:39.7972351Z #13 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 0.1s done
+build	Construir imágenes	2026-12-22T00:38:39.7972723Z #13 DONE 1.7s
+build	Construir imágenes	2026-12-22T00:38:39.9579602Z 
+build	Construir imágenes	2026-12-22T00:38:39.9580215Z #15 [api 2/7] WORKDIR /app
+build	Construir imágenes	2026-12-22T00:38:45.5084718Z #15 DONE 5.7s
+build	Construir imágenes	2026-12-22T00:38:45.5084966Z 
+build	Construir imágenes	2026-12-22T00:38:45.5085088Z #14 [frontend 2/2] COPY src/ /usr/share/nginx/html/
+build	Construir imágenes	2026-12-22T00:38:45.7286442Z #14 DONE 6.1s
+build	Construir imágenes	2026-12-22T00:38:45.7286778Z 
+build	Construir imágenes	2026-12-22T00:38:45.7287198Z #16 [api 3/7] COPY requirements.txt .
+build	Construir imágenes	2026-12-22T00:38:45.9267930Z #16 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:45.9268267Z 
+build	Construir imágenes	2026-12-22T00:38:45.9268404Z #17 [frontend] exporting to image
+build	Construir imágenes	2026-12-22T00:38:45.9268758Z #17 exporting layers 0.0s done
+build	Construir imágenes	2026-12-22T00:38:45.9269467Z #17 exporting manifest sha256:74bbeb28b4d0cf7df6d9eadf295ac3db9beb3cdaf28e5fbcc98193a561ff5275 done
+build	Construir imágenes	2026-12-22T00:38:45.9270339Z #17 exporting config sha256:7a6bfc1fc8a358949ffcee47b2a33632ab3d003e2e82d79195ac51fc81259355 done
+build	Construir imágenes	2026-12-22T00:38:45.9271278Z #17 exporting attestation manifest sha256:7d6bee5445565371f9b4ea4ab7924a05b6753536a68f259ef30533d240d8402e done
+build	Construir imágenes	2026-12-22T00:38:45.9272217Z #17 exporting manifest list sha256:c4cade99f86b67e7288d6755ef915f2026a1e01f143b01b3c015406580f365fb done
+build	Construir imágenes	2026-12-22T00:38:45.9272894Z #17 naming to docker.io/library/catalogo-frontend:1.0.0 done
+build	Construir imágenes	2026-12-22T00:38:45.9273397Z #17 unpacking to docker.io/library/catalogo-frontend:1.0.0
+build	Construir imágenes	2026-12-22T00:38:45.9273872Z #17 unpacking to docker.io/library/catalogo-frontend:1.0.0 0.3s done
+build	Construir imágenes	2026-12-22T00:38:46.1625920Z #17 DONE 0.4s
+build	Construir imágenes	2026-12-22T00:38:46.1626263Z 
+build	Construir imágenes	2026-12-22T00:38:46.1626469Z #18 [frontend] resolving provenance for metadata file
+build	Construir imágenes	2026-12-22T00:38:46.1713928Z #18 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:46.1714227Z 
+build	Construir imágenes	2026-12-22T00:38:46.1714531Z #19 [api 4/7] RUN pip install --no-cache-dir -r requirements.txt
+build	Construir imágenes	2026-12-22T00:38:46.8956453Z #19 1.372 Collecting flask==3.1.3 (from -r requirements.txt (line 1))
+build	Construir imágenes	2026-12-22T00:38:47.0010606Z #19 1.403   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+build	Construir imágenes	2026-12-22T00:38:47.0011225Z #19 1.421 Collecting gunicorn==27.0.1 (from -r requirements.txt (line 2))
+build	Construir imágenes	2026-12-22T00:38:47.0011666Z #19 1.428   Downloading gunicorn-27.0.1-py3-none-any.whl.metadata (5.6 kB)
+build	Construir imágenes	2026-12-22T00:38:47.0012118Z #19 1.454 Collecting blinker>=1.9.0 (from flask==3.1.3->-r requirements.txt (line 1))
+build	Construir imágenes	2026-12-22T00:38:47.0012561Z #19 1.462   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+build	Construir imágenes	2026-12-22T00:38:47.0012945Z #19 1.477 Collecting click>=8.1.3 (from flask==3.1.3->-r requirements.txt (line 1))
+build	Construir imágenes	2026-12-22T00:38:47.1147541Z #19 1.485   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+build	Construir imágenes	2026-12-22T00:38:47.1148792Z #19 1.496 Collecting itsdangerous>=2.2.0 (from flask==3.1.3->-r requirements.txt (line 1))
+build	Construir imágenes	2026-12-22T00:38:47.1149986Z #19 1.503   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+build	Construir imágenes	2026-12-22T00:38:47.1150829Z #19 1.516 Collecting jinja2>=3.1.2 (from flask==3.1.3->-r requirements.txt (line 1))
+build	Construir imágenes	2026-12-22T00:38:47.1151523Z #19 1.523   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+build	Construir imágenes	2026-12-22T00:38:47.1152115Z #19 1.566 Collecting markupsafe>=2.1.1 (from flask==3.1.3->-r requirements.txt (line 1))
+build	Construir imágenes	2026-12-22T00:38:47.1152969Z #19 1.575   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+build	Construir imágenes	2026-12-22T00:38:47.1154142Z #19 1.591 Collecting werkzeug>=3.1.0 (from flask==3.1.3->-r requirements.txt (line 1))
+build	Construir imágenes	2026-12-22T00:38:47.2173545Z #19 1.599   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+build	Construir imágenes	2026-12-22T00:38:47.2174277Z #19 1.612 Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+build	Construir imágenes	2026-12-22T00:38:47.2174725Z #19 1.626 Downloading gunicorn-27.0.1-py3-none-any.whl (263 kB)
+build	Construir imágenes	2026-12-22T00:38:47.2175204Z #19 1.640 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+build	Construir imágenes	2026-12-22T00:38:47.2175608Z #19 1.648 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+build	Construir imágenes	2026-12-22T00:38:47.2176402Z #19 1.655 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+build	Construir imágenes	2026-12-22T00:38:47.2176850Z #19 1.663 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+build	Construir imágenes	2026-12-22T00:38:47.2177588Z #19 1.671 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+build	Construir imágenes	2026-12-22T00:38:47.2178155Z #19 1.678 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+build	Construir imágenes	2026-12-22T00:38:47.2178650Z #19 1.694 Installing collected packages: markupsafe, itsdangerous, gunicorn, click, blinker, werkzeug, jinja2, flask
+build	Construir imágenes	2026-12-22T00:38:48.0946125Z #19 2.571 Successfully installed blinker-1.9.0 click-8.5.1 flask-3.1.3 gunicorn-27.0.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 werkzeug-3.1.9
+build	Construir imágenes	2026-12-22T00:38:48.3182491Z #19 2.571 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+build	Construir imágenes	2026-12-22T00:38:48.3184168Z #19 2.644 
+build	Construir imágenes	2026-12-22T00:38:48.3184403Z #19 2.644 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+build	Construir imágenes	2026-12-22T00:38:48.3184728Z #19 2.644 [notice] To update, run: pip install --upgrade pip
+build	Construir imágenes	2026-12-22T00:38:48.3980590Z #19 DONE 2.9s
+build	Construir imágenes	2026-12-22T00:38:48.5908051Z 
+build	Construir imágenes	2026-12-22T00:38:48.5908664Z #20 [api 5/7] COPY src/ ./src/
+build	Construir imágenes	2026-12-22T00:38:48.5909149Z #20 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:48.5909302Z 
+build	Construir imágenes	2026-12-22T00:38:48.5909426Z #21 [api 6/7] COPY tests/ ./tests/
+build	Construir imágenes	2026-12-22T00:38:48.5909631Z #21 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:48.5909720Z 
+build	Construir imágenes	2026-12-22T00:38:48.5909860Z #22 [api 7/7] RUN useradd --system --no-create-home apiuser
+build	Construir imágenes	2026-12-22T00:38:48.7262891Z #22 DONE 0.3s
+build	Construir imágenes	2026-12-22T00:38:48.8786591Z 
+build	Construir imágenes	2026-12-22T00:38:48.8787199Z #23 [api] exporting to image
+build	Construir imágenes	2026-12-22T00:38:49.3745446Z #23 exporting layers 0.6s done
+build	Construir imágenes	2026-12-22T00:38:49.5448240Z #23 exporting manifest sha256:a07ebbf8bb45f8a48b567037c639b5d5ada18dc88b584cd4a91336693573619a done
+build	Construir imágenes	2026-12-22T00:38:49.5449103Z #23 exporting config sha256:7ac71148608440082d2fb8049e125372c5daae33c5c031922e85ff3ccfde7ff6 done
+build	Construir imágenes	2026-12-22T00:38:49.5449726Z #23 exporting attestation manifest sha256:b9f96391476b9282b8007db4461155e78f01dd370b67ecbc69d4d7939849f799 done
+build	Construir imágenes	2026-12-22T00:38:49.5450307Z #23 exporting manifest list sha256:893e5a92f169ad228ec30eb35657e4809fece1aee08c7017ec87eeadd5dcd792 done
+build	Construir imágenes	2026-12-22T00:38:49.5450741Z #23 naming to docker.io/library/catalogo-api:1.0.0 done
+build	Construir imágenes	2026-12-22T00:38:49.5451027Z #23 unpacking to docker.io/library/catalogo-api:1.0.0
+build	Construir imágenes	2026-12-22T00:38:49.7319639Z #23 unpacking to docker.io/library/catalogo-api:1.0.0 0.3s done
+build	Construir imágenes	2026-12-22T00:38:49.8537670Z #23 DONE 1.0s
+build	Construir imágenes	2026-12-22T00:38:49.8537934Z 
+build	Construir imágenes	2026-12-22T00:38:49.8538136Z #24 [api] resolving provenance for metadata file
+build	Construir imágenes	2026-12-22T00:38:49.8616646Z #24 DONE 0.0s
+build	Construir imágenes	2026-12-22T00:38:49.8617355Z  Image catalogo-frontend:1.0.0 Built 
+build	Construir imágenes	2026-12-22T00:38:49.8617755Z  Image catalogo-api:1.0.0 Built 
+build	Post Run actions/checkout@v4	﻿2026-12-22T00:38:49.8813544Z Post job cleanup.
+build	Post Run actions/checkout@v4	2026-12-22T00:38:49.9509238Z [command]/usr/bin/git version
+build	Post Run actions/checkout@v4	2026-12-22T00:38:49.9546119Z git version 2.56.1
+build	Post Run actions/checkout@v4	2026-12-22T00:38:49.9577847Z Temporarily overriding HOME='/home/runner/work/_temp/750a5716-27b6-47b3-bda3-e98b6ef8d8f5' before making global git config changes
+build	Post Run actions/checkout@v4	2026-12-22T00:38:49.9579795Z Adding repository directory to the temporary git global config as a safe directory
+build	Post Run actions/checkout@v4	2026-12-22T00:38:49.9582397Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/s6-proyecto-devops/s6-proyecto-devops
+build	Post Run actions/checkout@v4	2026-12-22T00:38:49.9618721Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Post Run actions/checkout@v4	2026-12-22T00:38:49.9650083Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Post Run actions/checkout@v4	2026-12-22T00:38:49.9941215Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Post Run actions/checkout@v4	2026-12-22T00:38:49.9966868Z http.https://github.com/.extraheader
+build	Post Run actions/checkout@v4	2026-12-22T00:38:49.9982018Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build	Post Run actions/checkout@v4	2026-12-22T00:38:50.0018116Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Post Run actions/checkout@v4	2026-12-22T00:38:50.0290749Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Post Run actions/checkout@v4	2026-12-22T00:38:50.0324002Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Complete job	﻿2026-12-22T00:38:50.0687846Z Cleaning up orphan processes
+build	Complete job	2026-12-22T00:38:50.1137985Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+test	Set up job	﻿2026-12-22T00:38:59.8995835Z Current runner version: '2.338.2'
+test	Set up job	2026-12-22T00:38:59.9034019Z ##[group]Runner Image Provisioner
+test	Set up job	2026-12-22T00:38:59.9035150Z Hosted Compute Agent
+test	Set up job	2026-12-22T00:38:59.9035831Z Version: 20261207.648
+test	Set up job	2026-12-22T00:38:59.9036593Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+test	Set up job	2026-12-22T00:38:59.9037750Z Build Date: 2026-12-07T12:11:09Z
+test	Set up job	2026-12-22T00:38:59.9038517Z Worker ID: {10762d03-f657-463c-b593-d7b346d696e3}
+test	Set up job	2026-12-22T00:38:59.9039396Z Region: northcentralus
+test	Set up job	2026-12-22T00:38:59.9040055Z Cloud: Azure
+test	Set up job	2026-12-22T00:38:59.9040720Z ##[endgroup]
+test	Set up job	2026-12-22T00:38:59.9042295Z ##[group]Operating System
+test	Set up job	2026-12-22T00:38:59.9043079Z Ubuntu
+test	Set up job	2026-12-22T00:38:59.9043812Z 26.04.1
+test	Set up job	2026-12-22T00:38:59.9044407Z LTS
+test	Set up job	2026-12-22T00:38:59.9045039Z ##[endgroup]
+test	Set up job	2026-12-22T00:38:59.9045727Z ##[group]Runner Image
+test	Set up job	2026-12-22T00:38:59.9046408Z Image: ubuntu-26.04
+test	Set up job	2026-12-22T00:38:59.9047404Z Version: 20261214.36.1
+test	Set up job	2026-12-22T00:38:59.9048562Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+test	Set up job	2026-12-22T00:38:59.9050450Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+test	Set up job	2026-12-22T00:38:59.9051496Z ##[endgroup]
+test	Set up job	2026-12-22T00:38:59.9052753Z ##[group]GITHUB_TOKEN Permissions
+test	Set up job	2026-12-22T00:38:59.9054665Z Contents: read
+test	Set up job	2026-12-22T00:38:59.9055469Z Metadata: read
+test	Set up job	2026-12-22T00:38:59.9056148Z ##[endgroup]
+test	Set up job	2026-12-22T00:38:59.9058400Z Secret source: Actions
+test	Set up job	2026-12-22T00:38:59.9059564Z Cache mode: write
+test	Set up job	2026-12-22T00:38:59.9060321Z Prepare workflow directory
+test	Set up job	2026-12-22T00:38:59.9483910Z Prepare all required actions
+test	Set up job	2026-12-22T00:38:59.9590582Z Getting action download info
+test	Set up job	2026-12-22T00:39:00.2722871Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+test	Set up job	2026-12-22T00:39:00.4914056Z Complete job name: test
+test	Run actions/checkout@v4	﻿2026-12-22T00:39:00.5852649Z ##[group]Run actions/checkout@v4
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5853657Z with:
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5854211Z   repository: kamenemak/s6-proyecto-devops
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5858603Z   token: ***
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5859107Z   ssh-strict: true
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5859599Z   ssh-user: git
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5860105Z   persist-credentials: true
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5860651Z   clean: true
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5861154Z   sparse-checkout-cone-mode: true
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5861733Z   fetch-depth: 1
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5862220Z   fetch-tags: false
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5862717Z   show-progress: true
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5863219Z   lfs: false
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5863704Z   submodules: false
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5864217Z   set-safe-directory: true
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5864791Z   allow-unsafe-pr-checkout: false
+test	Run actions/checkout@v4	2026-12-22T00:39:00.5865637Z ##[endgroup]
+test	Run actions/checkout@v4	2026-12-22T00:39:00.6901948Z Syncing repository: kamenemak/s6-proyecto-devops
+test	Run actions/checkout@v4	2026-12-22T00:39:00.6905560Z ##[group]Getting Git version info
+test	Run actions/checkout@v4	2026-12-22T00:39:00.6907065Z Working directory is '/home/runner/work/s6-proyecto-devops/s6-proyecto-devops'
+test	Run actions/checkout@v4	2026-12-22T00:39:00.6908725Z [command]/usr/bin/git version
+test	Run actions/checkout@v4	2026-12-22T00:39:00.6931506Z git version 2.56.1
+test	Run actions/checkout@v4	2026-12-22T00:39:00.6954240Z ##[endgroup]
+test	Run actions/checkout@v4	2026-12-22T00:39:00.6970028Z Temporarily overriding HOME='/home/runner/work/_temp/ac54a774-8ee6-42f5-9c4c-39d095ab8f1e' before making global git config changes
+test	Run actions/checkout@v4	2026-12-22T00:39:00.6972884Z Adding repository directory to the temporary git global config as a safe directory
+test	Run actions/checkout@v4	2026-12-22T00:39:00.6975234Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/s6-proyecto-devops/s6-proyecto-devops
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7049361Z Deleting the contents of '/home/runner/work/s6-proyecto-devops/s6-proyecto-devops'
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7054870Z ##[group]Initializing the repository
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7059841Z [command]/usr/bin/git init /home/runner/work/s6-proyecto-devops/s6-proyecto-devops
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7208285Z hint: Using 'master' as the name for the initial branch. This default branch name
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7218070Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7219282Z hint: to use in all of your new repositories, which will suppress this warning,
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7221363Z hint: call:
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7222121Z hint:
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7223171Z hint: 	git config --global init.defaultBranch <name>
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7224313Z hint:
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7225383Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7227303Z hint: 'development'. The just-created branch can be renamed via this command:
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7228733Z hint:
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7229522Z hint: 	git branch -m <name>
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7230413Z hint:
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7231563Z hint: Disable this message with "git config set advice.defaultBranchName false"
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7244386Z Initialized empty Git repository in /home/runner/work/s6-proyecto-devops/s6-proyecto-devops/.git/
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7253283Z [command]/usr/bin/git remote add origin https://github.com/kamenemak/s6-proyecto-devops
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7317769Z ##[endgroup]
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7320089Z ##[group]Disabling automatic garbage collection
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7322121Z [command]/usr/bin/git config --local gc.auto 0
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7357258Z ##[endgroup]
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7358559Z ##[group]Setting up auth
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7364168Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7413249Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7935145Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test	Run actions/checkout@v4	2026-12-22T00:39:00.7969370Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test	Run actions/checkout@v4	2026-12-22T00:39:00.8240331Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test	Run actions/checkout@v4	2026-12-22T00:39:00.8276449Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test	Run actions/checkout@v4	2026-12-22T00:39:00.8594297Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+test	Run actions/checkout@v4	2026-12-22T00:39:00.8598612Z ##[endgroup]
+test	Run actions/checkout@v4	2026-12-22T00:39:00.8599456Z ##[group]Fetching the repository
+test	Run actions/checkout@v4	2026-12-22T00:39:00.8611544Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +439d0a87d9b7c66392525e78bba838a0aec56b1e:refs/remotes/pull/1/merge
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1202810Z From https://github.com/kamenemak/s6-proyecto-devops
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1204207Z  * [new ref]         439d0a87d9b7c66392525e78bba838a0aec56b1e -> pull/1/merge
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1209171Z ##[endgroup]
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1210149Z ##[group]Determining the checkout info
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1212694Z ##[endgroup]
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1218579Z [command]/usr/bin/git sparse-checkout disable
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1276783Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1308776Z ##[group]Checking out the ref
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1311820Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/1/merge
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1377478Z Note: switching to 'refs/remotes/pull/1/merge'.
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1378338Z 
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1378983Z You are in 'detached HEAD' state. You can look around, make experimental
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1380512Z changes and commit them, and you can discard any commits you make in this
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1381813Z state without impacting any branches by switching back to a branch.
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1382353Z 
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1382756Z If you want to create a new branch to retain commits you create, you may
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1383636Z do so (now or later) by using -c with the switch command. Example:
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1384227Z 
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1384471Z   git switch -c <new-branch-name>
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1384811Z 
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1385297Z Or undo this operation with:
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1385623Z 
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1385832Z   git switch -
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1386088Z 
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1386506Z Turn off this advice by setting config variable advice.detachedHead to false
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1387694Z 
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1388755Z HEAD is now at 439d0a8 Merge b8ede86c4312a27ec1079c1aba39ecc6a965f019 into 6c08f3d984c93f593a7296dee690652997982d9e
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1390843Z ##[endgroup]
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1434840Z [command]/usr/bin/git log -1 --format=%H
+test	Run actions/checkout@v4	2026-12-22T00:39:01.1459114Z 439d0a87d9b7c66392525e78bba838a0aec56b1e
+test	Pruebas unitarias de la API	﻿2026-12-22T00:39:01.1694471Z ##[group]Run docker compose run --rm --build --no-deps api python -m unittest discover -s tests -v
+test	Pruebas unitarias de la API	2026-12-22T00:39:01.1695779Z ^[[36;1mdocker compose run --rm --build --no-deps api python -m unittest discover -s tests -v^[[0m
+test	Pruebas unitarias de la API	2026-12-22T00:39:01.1737402Z shell: /usr/bin/bash -e {0}
+test	Pruebas unitarias de la API	2026-12-22T00:39:01.1737971Z ##[endgroup]
+test	Pruebas unitarias de la API	2026-12-22T00:39:01.5985260Z  Network s6-proyecto-devops_interna Creating 
+test	Pruebas unitarias de la API	2026-12-22T00:39:01.6357995Z  Network s6-proyecto-devops_interna Created 
+test	Pruebas unitarias de la API	2026-12-22T00:39:01.9533998Z  Image catalogo-api:1.0.0 Building 
+test	Pruebas unitarias de la API	2026-12-22T00:39:02.3972344Z #1 [internal] load local bake definitions
+test	Pruebas unitarias de la API	2026-12-22T00:39:02.5473382Z #1 reading from stdin 576B done
+test	Pruebas unitarias de la API	2026-12-22T00:39:02.5474603Z #1 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:39:02.6638114Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:02.6639389Z #2 [internal] load build definition from Dockerfile
+test	Pruebas unitarias de la API	2026-12-22T00:39:02.6641139Z #2 transferring dockerfile: 650B done
+test	Pruebas unitarias de la API	2026-12-22T00:39:02.6642403Z #2 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:39:02.6642939Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:02.6643714Z #3 [auth] library/python:pull token for registry-1.docker.io
+test	Pruebas unitarias de la API	2026-12-22T00:39:02.8146288Z #3 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:39:02.8147335Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:02.8148263Z #4 [internal] load metadata for docker.io/library/python:3.12-slim
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.0787554Z #4 DONE 0.5s
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.1821724Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.1822856Z #5 [internal] load .dockerignore
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.1825139Z #5 transferring context: 64B done
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.1827356Z #5 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.1828387Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.1829230Z #6 [internal] load build context
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.1831259Z #6 transferring context: 2.24kB done
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.1833391Z #6 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.1834409Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.1837452Z #7 [1/7] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.1843797Z #7 resolve docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14 0.0s done
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.1849477Z #7 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.0s done
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.3060059Z #7 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.1s done
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.3069392Z #7 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.1s done
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.3073189Z #7 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 11.53MB / 29.93MB 0.2s
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.4183038Z #7 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.3s done
+test	Pruebas unitarias de la API	2026-12-22T00:39:03.5717409Z #7 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.1068708Z #7 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.7s done
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.1070071Z #7 DONE 1.0s
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.3289112Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.3293927Z #7 [1/7] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.3295674Z #7 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.3297318Z #7 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.5143564Z #7 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.3s done
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.5145144Z #7 DONE 1.4s
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.6715087Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.6715993Z #7 [1/7] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.6717605Z #7 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.6718774Z #7 DONE 1.4s
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.6719084Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:04.6719306Z #8 [2/7] WORKDIR /app
+test	Pruebas unitarias de la API	2026-12-22T00:39:05.7117915Z #8 DONE 1.2s
+test	Pruebas unitarias de la API	2026-12-22T00:39:05.8767331Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:05.8768806Z #9 [3/7] COPY requirements.txt .
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.1467660Z #9 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.1467942Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.1468219Z #10 [4/7] RUN pip install --no-cache-dir -r requirements.txt
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.1468920Z #10 1.420 Collecting flask==3.1.3 (from -r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.2900805Z #10 1.438   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.2901608Z #10 1.455 Collecting gunicorn==27.0.1 (from -r requirements.txt (line 2))
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.2902300Z #10 1.459   Downloading gunicorn-27.0.1-py3-none-any.whl.metadata (5.6 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.2903081Z #10 1.469 Collecting blinker>=1.9.0 (from flask==3.1.3->-r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.2903788Z #10 1.472   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.2904452Z #10 1.487 Collecting click>=8.1.3 (from flask==3.1.3->-r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.2905109Z #10 1.490   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.2905810Z #10 1.498 Collecting itsdangerous>=2.2.0 (from flask==3.1.3->-r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.2906574Z #10 1.501   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.2907546Z #10 1.513 Collecting jinja2>=3.1.2 (from flask==3.1.3->-r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.2908206Z #10 1.516   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.2908884Z #10 1.564 Collecting markupsafe>=2.1.1 (from flask==3.1.3->-r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.5227196Z #10 1.567   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.5229363Z #10 1.586 Collecting werkzeug>=3.1.0 (from flask==3.1.3->-r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.5231346Z #10 1.590   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.5232709Z #10 1.600 Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.5234002Z #10 1.605 Downloading gunicorn-27.0.1-py3-none-any.whl (263 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.5235293Z #10 1.610 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.5236591Z #10 1.613 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.5362562Z #10 1.617 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.5363404Z #10 1.619 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.5364571Z #10 1.623 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.5365753Z #10 1.626 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.5366824Z #10 1.646 Installing collected packages: markupsafe, itsdangerous, gunicorn, click, blinker, werkzeug, jinja2, flask
+test	Pruebas unitarias de la API	2026-12-22T00:39:07.8743913Z #10 2.148 Successfully installed blinker-1.9.0 click-8.5.1 flask-3.1.3 gunicorn-27.0.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 werkzeug-3.1.9
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.0172069Z #10 2.149 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.0181168Z #10 2.207 
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.0186650Z #10 2.207 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.0194454Z #10 2.207 [notice] To update, run: pip install --upgrade pip
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.0196386Z #10 DONE 2.3s
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.2144929Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.2145958Z #11 [5/7] COPY src/ ./src/
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.2146424Z #11 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.2146565Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.2146780Z #12 [6/7] COPY tests/ ./tests/
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.2147412Z #12 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.2147630Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.2147896Z #13 [7/7] RUN useradd --system --no-create-home apiuser
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.2162807Z #13 DONE 0.2s
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.3700572Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.3701102Z #14 exporting to image
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.3701555Z #14 exporting layers
+test	Pruebas unitarias de la API	2026-12-22T00:39:08.8908948Z #14 exporting layers 0.7s done
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.0779659Z #14 exporting manifest sha256:4cdde3fa0a3d5fd8c252d81129532beda1d7b674ef400bd0c0868d5a7faf6aa4 done
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.0780660Z #14 exporting config sha256:3801bef0d7e2425205181897e60ecbcfb7a9bd6eecf0e5e98b35957ea56779bb done
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.0781512Z #14 exporting attestation manifest sha256:90a08aa4eb9c418d6302b48419816415006eeac74fb02e6c3b81388b893c530b done
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.0782575Z #14 exporting manifest list sha256:98cbef343459a4848f6e79b81e373a9259741ea587664a00c032de299823bf68 done
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.0783538Z #14 naming to docker.io/library/catalogo-api:1.0.0 done
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.0784201Z #14 unpacking to docker.io/library/catalogo-api:1.0.0
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.1615668Z #14 unpacking to docker.io/library/catalogo-api:1.0.0 0.2s done
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.2453221Z #14 DONE 1.0s
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.2453836Z  Image catalogo-api:1.0.0 Built 
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.2454163Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.2454464Z #15 resolving provenance for metadata file
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.2455118Z #15 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.2460825Z  Container s6-proyecto-devops-api-run-2b961736dcb0 Creating 
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.3047840Z  Container s6-proyecto-devops-api-run-2b961736dcb0 Created 
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.6939095Z test_documentos (test_app.CatalogoTest.test_documentos) ... ok
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.6952702Z test_filtro_por_categoria (test_app.CatalogoTest.test_filtro_por_categoria) ... ok
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.6953943Z test_health (test_app.CatalogoTest.test_health) ... ok
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.6954729Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.6955435Z ----------------------------------------------------------------------
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.6955992Z Ran 3 tests in 0.026s
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.6956403Z 
+test	Pruebas unitarias de la API	2026-12-22T00:39:09.6956744Z OK
+test	Levantar la solución	﻿2026-12-22T00:39:09.8121155Z ##[group]Run docker compose up -d --build --wait
+test	Levantar la solución	2026-12-22T00:39:09.8121584Z ^[[36;1mdocker compose up -d --build --wait^[[0m
+test	Levantar la solución	2026-12-22T00:39:09.8160988Z shell: /usr/bin/bash -e {0}
+test	Levantar la solución	2026-12-22T00:39:09.8161260Z ##[endgroup]
+test	Levantar la solución	2026-12-22T00:39:09.9366227Z  Image catalogo-frontend:1.0.0 Building 
+test	Levantar la solución	2026-12-22T00:39:09.9366727Z  Image catalogo-api:1.0.0 Building 
+test	Levantar la solución	2026-12-22T00:39:09.9977407Z #1 [internal] load local bake definitions
+test	Levantar la solución	2026-12-22T00:39:10.1294348Z #1 reading from stdin 1.09kB done
+test	Levantar la solución	2026-12-22T00:39:10.1295083Z #1 DONE 0.0s
+test	Levantar la solución	2026-12-22T00:39:10.1295378Z 
+test	Levantar la solución	2026-12-22T00:39:10.1295632Z #2 [api internal] load build definition from Dockerfile
+test	Levantar la solución	2026-12-22T00:39:10.1296223Z #2 transferring dockerfile: 650B done
+test	Levantar la solución	2026-12-22T00:39:10.1296707Z #2 DONE 0.0s
+test	Levantar la solución	2026-12-22T00:39:10.1297172Z 
+test	Levantar la solución	2026-12-22T00:39:10.1297464Z #3 [frontend internal] load build definition from Dockerfile
+test	Levantar la solución	2026-12-22T00:39:10.1298055Z #3 transferring dockerfile: 183B done
+test	Levantar la solución	2026-12-22T00:39:10.1298397Z #3 DONE 0.0s
+test	Levantar la solución	2026-12-22T00:39:10.1298518Z 
+test	Levantar la solución	2026-12-22T00:39:10.1298737Z #4 [auth] library/nginx:pull token for registry-1.docker.io
+test	Levantar la solución	2026-12-22T00:39:10.2332357Z #4 DONE 0.0s
+test	Levantar la solución	2026-12-22T00:39:10.2333260Z 
+test	Levantar la solución	2026-12-22T00:39:10.2333916Z #5 [api internal] load metadata for docker.io/library/python:3.12-slim
+test	Levantar la solución	2026-12-22T00:39:10.2334851Z #5 DONE 0.1s
+test	Levantar la solución	2026-12-22T00:39:10.2335090Z 
+test	Levantar la solución	2026-12-22T00:39:10.2335286Z #6 [api internal] load .dockerignore
+test	Levantar la solución	2026-12-22T00:39:10.2336333Z #6 transferring context: 64B done
+test	Levantar la solución	2026-12-22T00:39:10.2336666Z #6 DONE 0.0s
+test	Levantar la solución	2026-12-22T00:39:10.2336782Z 
+test	Levantar la solución	2026-12-22T00:39:10.2337409Z #7 [api 1/7] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+test	Levantar la solución	2026-12-22T00:39:10.2338314Z #7 resolve docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14 0.0s done
+test	Levantar la solución	2026-12-22T00:39:10.2338894Z #7 DONE 0.0s
+test	Levantar la solución	2026-12-22T00:39:10.2339018Z 
+test	Levantar la solución	2026-12-22T00:39:10.2339172Z #8 [api internal] load build context
+test	Levantar la solución	2026-12-22T00:39:10.2339679Z #8 transferring context: 152B done
+test	Levantar la solución	2026-12-22T00:39:10.2340355Z #8 DONE 0.0s
+test	Levantar la solución	2026-12-22T00:39:10.2340611Z 
+test	Levantar la solución	2026-12-22T00:39:10.2340786Z #9 [api 6/7] COPY tests/ ./tests/
+test	Levantar la solución	2026-12-22T00:39:10.2341277Z #9 CACHED
+test	Levantar la solución	2026-12-22T00:39:10.2341384Z 
+test	Levantar la solución	2026-12-22T00:39:10.2341581Z #10 [api 2/7] WORKDIR /app
+test	Levantar la solución	2026-12-22T00:39:10.2341974Z #10 CACHED
+test	Levantar la solución	2026-12-22T00:39:10.2342120Z 
+test	Levantar la solución	2026-12-22T00:39:10.2342452Z #11 [api 3/7] COPY requirements.txt .
+test	Levantar la solución	2026-12-22T00:39:10.2342987Z #11 CACHED
+test	Levantar la solución	2026-12-22T00:39:10.2343237Z 
+test	Levantar la solución	2026-12-22T00:39:10.2343533Z #12 [api 4/7] RUN pip install --no-cache-dir -r requirements.txt
+test	Levantar la solución	2026-12-22T00:39:10.2344147Z #12 CACHED
+test	Levantar la solución	2026-12-22T00:39:10.2344349Z 
+test	Levantar la solución	2026-12-22T00:39:10.2344514Z #13 [api 5/7] COPY src/ ./src/
+test	Levantar la solución	2026-12-22T00:39:10.2344916Z #13 CACHED
+test	Levantar la solución	2026-12-22T00:39:10.2345030Z 
+test	Levantar la solución	2026-12-22T00:39:10.2345423Z #14 [api 7/7] RUN useradd --system --no-create-home apiuser
+test	Levantar la solución	2026-12-22T00:39:10.2346006Z #14 CACHED
+test	Levantar la solución	2026-12-22T00:39:10.2346194Z 
+test	Levantar la solución	2026-12-22T00:39:10.2346374Z #15 [api] exporting to image
+test	Levantar la solución	2026-12-22T00:39:10.2346817Z #15 exporting layers done
+test	Levantar la solución	2026-12-22T00:39:10.2347742Z #15 exporting manifest sha256:4cdde3fa0a3d5fd8c252d81129532beda1d7b674ef400bd0c0868d5a7faf6aa4 done
+test	Levantar la solución	2026-12-22T00:39:10.2349080Z #15 exporting config sha256:3801bef0d7e2425205181897e60ecbcfb7a9bd6eecf0e5e98b35957ea56779bb done
+test	Levantar la solución	2026-12-22T00:39:10.2350331Z #15 exporting attestation manifest sha256:68abeaf82e2523245be6a47f4c7af944c48a9ac71f373cdea515cccd37bbbb4d done
+test	Levantar la solución	2026-12-22T00:39:10.2352213Z #15 exporting manifest list sha256:9e8488adbf613bdd66ff9e112fb5d85d830d529ad369bf600376901a375b0b9d done
+test	Levantar la solución	2026-12-22T00:39:10.2353301Z #15 naming to docker.io/library/catalogo-api:1.0.0 done
+test	Levantar la solución	2026-12-22T00:39:10.2354226Z #15 unpacking to docker.io/library/catalogo-api:1.0.0 done
+test	Levantar la solución	2026-12-22T00:39:10.2354805Z #15 DONE 0.1s
+test	Levantar la solución	2026-12-22T00:39:10.2354998Z 
+test	Levantar la solución	2026-12-22T00:39:10.2355362Z #16 [frontend internal] load metadata for docker.io/library/nginx:alpine
+test	Levantar la solución	2026-12-22T00:39:10.4298455Z #16 ...
+test	Levantar la solución	2026-12-22T00:39:10.4298770Z 
+test	Levantar la solución	2026-12-22T00:39:10.4299011Z #17 [api] resolving provenance for metadata file
+test	Levantar la solución	2026-12-22T00:39:10.4299804Z #17 DONE 0.0s
+test	Levantar la solución	2026-12-22T00:39:10.5125045Z 
+test	Levantar la solución	2026-12-22T00:39:10.5127481Z #16 [frontend internal] load metadata for docker.io/library/nginx:alpine
+test	Levantar la solución	2026-12-22T00:39:10.5128446Z #16 DONE 0.5s
+test	Levantar la solución	2026-12-22T00:39:10.6557969Z 
+test	Levantar la solución	2026-12-22T00:39:10.6558801Z #18 [frontend internal] load .dockerignore
+test	Levantar la solución	2026-12-22T00:39:10.6559463Z #18 transferring context: 45B done
+test	Levantar la solución	2026-12-22T00:39:10.6559961Z #18 DONE 0.0s
+test	Levantar la solución	2026-12-22T00:39:10.6560205Z 
+test	Levantar la solución	2026-12-22T00:39:10.6560401Z #19 [frontend internal] load build context
+test	Levantar la solución	2026-12-22T00:39:10.6560914Z #19 transferring context: 2.58kB done
+test	Levantar la solución	2026-12-22T00:39:10.6561377Z #19 DONE 0.0s
+test	Levantar la solución	2026-12-22T00:39:10.6561588Z 
+test	Levantar la solución	2026-12-22T00:39:10.6562509Z #20 [frontend 1/2] FROM docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+test	Levantar la solución	2026-12-22T00:39:10.6564420Z #20 resolve docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8 0.0s done
+test	Levantar la solución	2026-12-22T00:39:10.6565903Z #20 sha256:1dbf173d44d834182da9fc2e8ef156a46b9ca75783b215e6eaa7b7268b0106d2 1.40kB / 1.40kB 0.1s done
+test	Levantar la solución	2026-12-22T00:39:10.8863507Z #20 sha256:efd59dbee6cb702d814d3a51dcd15d00675045e4734b90aef6135ce7b6734449 1.21kB / 1.21kB 0.1s done
+test	Levantar la solución	2026-12-22T00:39:10.8864926Z #20 sha256:d72716520005da427f2d4eb2a1e45f3f21b701271fbcb92bbda80f68cbace716 405B / 405B 0.1s done
+test	Levantar la solución	2026-12-22T00:39:10.8865884Z #20 sha256:f4ebd0cf185181b4c5416519ddb686fae01a555cfb150abdf52c959722acd366 964B / 964B 0.0s done
+test	Levantar la solución	2026-12-22T00:39:10.8867460Z #20 sha256:a9c6fa43bf1ae56f54dbccd12b96f0a67371ae28159b4ae608383c15b00bd236 629B / 629B 0.0s done
+test	Levantar la solución	2026-12-22T00:39:10.8868401Z #20 sha256:2059805b74b570b36395a65a45f8a46bb7d961349e21830a7b6ed4b17b3ce684 20.51MB / 20.51MB 0.1s done
+test	Levantar la solución	2026-12-22T00:39:10.8869250Z #20 sha256:430378e043dfc6bdc0ed06a7621ef1ab1192a95592922e1628f76e02c31b6430 4.42MB / 4.42MB 0.1s done
+test	Levantar la solución	2026-12-22T00:39:10.8870232Z #20 extracting sha256:430378e043dfc6bdc0ed06a7621ef1ab1192a95592922e1628f76e02c31b6430 0.1s done
+test	Levantar la solución	2026-12-22T00:39:10.8870838Z #20 DONE 0.4s
+test	Levantar la solución	2026-12-22T00:39:11.0650820Z 
+test	Levantar la solución	2026-12-22T00:39:11.0651888Z #20 [frontend 1/2] FROM docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+test	Levantar la solución	2026-12-22T00:39:11.0652719Z #20 extracting sha256:a9c6fa43bf1ae56f54dbccd12b96f0a67371ae28159b4ae608383c15b00bd236 done
+test	Levantar la solución	2026-12-22T00:39:11.0653379Z #20 extracting sha256:f4ebd0cf185181b4c5416519ddb686fae01a555cfb150abdf52c959722acd366 done
+test	Levantar la solución	2026-12-22T00:39:11.0654024Z #20 extracting sha256:d72716520005da427f2d4eb2a1e45f3f21b701271fbcb92bbda80f68cbace716 done
+test	Levantar la solución	2026-12-22T00:39:11.0654632Z #20 extracting sha256:efd59dbee6cb702d814d3a51dcd15d00675045e4734b90aef6135ce7b6734449 done
+test	Levantar la solución	2026-12-22T00:39:11.0655241Z #20 extracting sha256:1dbf173d44d834182da9fc2e8ef156a46b9ca75783b215e6eaa7b7268b0106d2 done
+test	Levantar la solución	2026-12-22T00:39:11.0655825Z #20 extracting sha256:2059805b74b570b36395a65a45f8a46bb7d961349e21830a7b6ed4b17b3ce684
+test	Levantar la solución	2026-12-22T00:39:11.2325417Z #20 extracting sha256:2059805b74b570b36395a65a45f8a46bb7d961349e21830a7b6ed4b17b3ce684 0.3s done
+test	Levantar la solución	2026-12-22T00:39:11.2327475Z #20 DONE 0.7s
+test	Levantar la solución	2026-12-22T00:39:11.3332641Z 
+test	Levantar la solución	2026-12-22T00:39:11.3333182Z #21 [frontend 2/2] COPY src/ /usr/share/nginx/html/
+test	Levantar la solución	2026-12-22T00:39:11.3333830Z #21 DONE 0.0s
+test	Levantar la solución	2026-12-22T00:39:11.3334086Z 
+test	Levantar la solución	2026-12-22T00:39:11.3334294Z #22 [frontend] exporting to image
+test	Levantar la solución	2026-12-22T00:39:11.3334869Z #22 exporting layers 0.0s done
+test	Levantar la solución	2026-12-22T00:39:11.3335605Z #22 exporting manifest sha256:26e83ef065b78bf15bbef13e5201655235ef56875155c52e1113f292b737c833 done
+test	Levantar la solución	2026-12-22T00:39:11.3336514Z #22 exporting config sha256:0efdd05e588d5bf4c6467d2836597e4e610000d6d49314ce7bc6c64a2621048f done
+test	Levantar la solución	2026-12-22T00:39:11.3338090Z #22 exporting attestation manifest sha256:edca7536675c0d5687fcc52f17b28947c7201d29c5e17a64f8dd1eee7a1b0eaf done
+test	Levantar la solución	2026-12-22T00:39:11.3339030Z #22 exporting manifest list sha256:104fb2f584bf382b23b80b5cf0ad451eb614be284b7057b5b785dedc2388e502
+test	Levantar la solución	2026-12-22T00:39:11.4225828Z #22 exporting manifest list sha256:104fb2f584bf382b23b80b5cf0ad451eb614be284b7057b5b785dedc2388e502 done
+test	Levantar la solución	2026-12-22T00:39:11.4227421Z #22 naming to docker.io/library/catalogo-frontend:1.0.0 done
+test	Levantar la solución	2026-12-22T00:39:11.4228035Z  Image catalogo-api:1.0.0 Built 
+test	Levantar la solución	2026-12-22T00:39:11.4228496Z  Image catalogo-frontend:1.0.0 Built 
+test	Levantar la solución	2026-12-22T00:39:11.4229104Z #22 unpacking to docker.io/library/catalogo-frontend:1.0.0 0.0s done
+test	Levantar la solución	2026-12-22T00:39:11.4229713Z #22 DONE 0.1s
+test	Levantar la solución	2026-12-22T00:39:11.4229913Z 
+test	Levantar la solución	2026-12-22T00:39:11.4230074Z #23 [frontend] resolving provenance for metadata file
+test	Levantar la solución	2026-12-22T00:39:11.4230406Z #23 DONE 0.0s
+test	Levantar la solución	2026-12-22T00:39:11.4244866Z  Container s6-proyecto-devops-api-1 Creating 
+test	Levantar la solución	2026-12-22T00:39:11.4582023Z  Container s6-proyecto-devops-api-1 Created 
+test	Levantar la solución	2026-12-22T00:39:11.4582714Z  Container s6-proyecto-devops-frontend-1 Creating 
+test	Levantar la solución	2026-12-22T00:39:11.4899474Z  Container s6-proyecto-devops-frontend-1 Created 
+test	Levantar la solución	2026-12-22T00:39:11.5060851Z  Container s6-proyecto-devops-api-1 Starting 
+test	Levantar la solución	2026-12-22T00:39:11.6194212Z  Container s6-proyecto-devops-api-1 Started 
+test	Levantar la solución	2026-12-22T00:39:11.6195276Z  Container s6-proyecto-devops-api-1 Waiting 
+test	Levantar la solución	2026-12-22T00:39:22.1214046Z  Container s6-proyecto-devops-api-1 Healthy 
+test	Levantar la solución	2026-12-22T00:39:22.1214740Z  Container s6-proyecto-devops-frontend-1 Starting 
+test	Levantar la solución	2026-12-22T00:39:22.2715261Z  Container s6-proyecto-devops-frontend-1 Started 
+test	Levantar la solución	2026-12-22T00:39:22.2716047Z  Container s6-proyecto-devops-api-1 Waiting 
+test	Levantar la solución	2026-12-22T00:39:22.2716439Z  Container s6-proyecto-devops-frontend-1 Waiting 
+test	Levantar la solución	2026-12-22T00:39:22.7730904Z  Container s6-proyecto-devops-api-1 Healthy 
+test	Levantar la solución	2026-12-22T00:39:32.7725568Z  Container s6-proyecto-devops-frontend-1 Healthy 
+test	Probar /health a través de Nginx	﻿2026-12-22T00:39:32.7799660Z ##[group]Run curl --fail http://localhost:8080/health
+test	Probar /health a través de Nginx	2026-12-22T00:39:32.7800104Z ^[[36;1mcurl --fail http://localhost:8080/health^[[0m
+test	Probar /health a través de Nginx	2026-12-22T00:39:32.7836627Z shell: /usr/bin/bash -e {0}
+test	Probar /health a través de Nginx	2026-12-22T00:39:32.7837106Z ##[endgroup]
+test	Probar /health a través de Nginx	2026-12-22T00:39:32.8003853Z   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+test	Probar /health a través de Nginx	2026-12-22T00:39:32.8004624Z                                  Dload  Upload  Total   Spent   Left   Speed
+test	Probar /health a través de Nginx	2026-12-22T00:39:32.8005028Z 
+test	Probar /health a través de Nginx	2026-12-22T00:39:32.8026687Z   0      0   0      0   0      0      0      0                              0
+test	Probar /health a través de Nginx	2026-12-22T00:39:32.8027588Z 100     52 100     52   0      0  15536      0                              0
+test	Probar /health a través de Nginx	2026-12-22T00:39:32.8028278Z 100     52 100     52   0      0  15285      0                              0
+test	Probar /health a través de Nginx	2026-12-22T00:39:32.8029059Z 100     52 100     52   0      0  15028      0                              0
+test	Probar /health a través de Nginx	2026-12-22T00:39:32.8031385Z {"entorno":"local","status":"ok","version":"1.0.0"}
+test	Probar /api/documentos a través de Nginx	﻿2026-12-22T00:39:32.8067618Z ##[group]Run curl --fail http://localhost:8080/api/documentos
+test	Probar /api/documentos a través de Nginx	2026-12-22T00:39:32.8068110Z ^[[36;1mcurl --fail http://localhost:8080/api/documentos^[[0m
+test	Probar /api/documentos a través de Nginx	2026-12-22T00:39:32.8100435Z shell: /usr/bin/bash -e {0}
+test	Probar /api/documentos a través de Nginx	2026-12-22T00:39:32.8100702Z ##[endgroup]
+test	Probar /api/documentos a través de Nginx	2026-12-22T00:39:32.8199283Z   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+test	Probar /api/documentos a través de Nginx	2026-12-22T00:39:32.8200089Z                                  Dload  Upload  Total   Spent   Left   Speed
+test	Probar /api/documentos a través de Nginx	2026-12-22T00:39:32.8200543Z 
+test	Probar /api/documentos a través de Nginx	2026-12-22T00:39:32.8216822Z {"documentos":[{"categoria":"Procedimientos","id":1,"titulo":"Procedimiento de compras","version":"2.1"},{"categoria":"Formularios","id":2,"titulo":"Solicitud de permiso administrativo","version":"1.4"},{"categoria":"Reglamentos","id":3,"titulo":"Reglamento interno de archivo","version":"3.0"},{"categoria":"Instructivos","id":4,"titulo":"Instructivo de correo institucional","version":"1.0"},{"categoria":"Formularios","id":5,"titulo":"Formulario de solicitud de materiales","version":"1.2"}],"total":5}
+test	Probar /api/documentos a través de Nginx	2026-12-22T00:39:32.8219352Z   0      0   0      0   0      0      0      0                              0
+test	Probar /api/documentos a través de Nginx	2026-12-22T00:39:32.8222534Z 100    506 100    506   0      0 346.5k      0                              0
+test	Probar /api/documentos a través de Nginx	2026-12-22T00:39:32.8223268Z 100    506 100    506   0      0 333.4k      0                              0
+test	Probar /api/documentos a través de Nginx	2026-12-22T00:39:32.8223951Z 100    506 100    506   0      0 321.7k      0                              0
+test	Mostrar logs	﻿2026-12-22T00:39:32.8254971Z ##[group]Run docker compose logs
+test	Mostrar logs	2026-12-22T00:39:32.8255287Z ^[[36;1mdocker compose logs^[[0m
+test	Mostrar logs	2026-12-22T00:39:32.8288004Z shell: /usr/bin/bash -e {0}
+test	Mostrar logs	2026-12-22T00:39:32.8288266Z ##[endgroup]
+test	Mostrar logs	2026-12-22T00:39:32.9079037Z frontend-1  | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+test	Mostrar logs	2026-12-22T00:39:32.9080081Z api-1  | [2026-12-22 00:39:11 +0000] [1] [INFO] Starting gunicorn 27.0.1
+test	Mostrar logs	2026-12-22T00:39:32.9080646Z api-1  | [2026-12-22 00:39:11 +0000] [1] [INFO] Listening at: http://0.0.0.0:5000 (1)
+test	Mostrar logs	2026-12-22T00:39:32.9081130Z api-1  | [2026-12-22 00:39:11 +0000] [1] [INFO] Using worker: sync
+test	Mostrar logs	2026-12-22T00:39:32.9081560Z api-1  | [2026-12-22 00:39:11 +0000] [7] [INFO] Booting worker with pid: 7
+test	Mostrar logs	2026-12-22T00:39:32.9082094Z frontend-1  | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+test	Mostrar logs	2026-12-22T00:39:32.9082744Z frontend-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+test	Mostrar logs	2026-12-22T00:39:32.9083521Z frontend-1  | 10-listen-on-ipv6-by-default.sh: info: can not modify /etc/nginx/conf.d/default.conf (read-only file system?)
+test	Mostrar logs	2026-12-22T00:39:32.9084308Z frontend-1  | /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+test	Mostrar logs	2026-12-22T00:39:32.9084940Z frontend-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+test	Mostrar logs	2026-12-22T00:39:32.9085816Z frontend-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+test	Mostrar logs	2026-12-22T00:39:32.9086420Z frontend-1  | /docker-entrypoint.sh: Configuration complete; ready for start up
+test	Mostrar logs	2026-12-22T00:39:32.9087196Z frontend-1  | 2026/12/22 00:39:22 [notice] 1#1: using the "epoll" event method
+test	Mostrar logs	2026-12-22T00:39:32.9087654Z frontend-1  | 2026/12/22 00:39:22 [notice] 1#1: nginx/1.31.11
+test	Mostrar logs	2026-12-22T00:39:32.9088090Z frontend-1  | 2026/12/22 00:39:22 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+test	Mostrar logs	2026-12-22T00:39:32.9088558Z frontend-1  | 2026/12/22 00:39:22 [notice] 1#1: OS: Linux 7.0.0-1024-azure
+test	Mostrar logs	2026-12-22T00:39:32.9089029Z frontend-1  | 2026/12/22 00:39:22 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 65536:65536
+test	Mostrar logs	2026-12-22T00:39:32.9089497Z frontend-1  | 2026/12/22 00:39:22 [notice] 1#1: start worker processes
+test	Mostrar logs	2026-12-22T00:39:32.9089937Z frontend-1  | 2026/12/22 00:39:22 [notice] 1#1: start worker process 21
+test	Mostrar logs	2026-12-22T00:39:32.9090374Z frontend-1  | 2026/12/22 00:39:22 [notice] 1#1: start worker process 22
+test	Mostrar logs	2026-12-22T00:39:32.9090803Z frontend-1  | 2026/12/22 00:39:22 [notice] 1#1: start worker process 23
+test	Mostrar logs	2026-12-22T00:39:32.9091215Z frontend-1  | 2026/12/22 00:39:22 [notice] 1#1: start worker process 24
+test	Mostrar logs	2026-12-22T00:39:32.9091744Z frontend-1  | 127.0.0.1 - - [22/Dec/2026:00:39:32 +0000] "GET / HTTP/1.1" 200 742 "-" "Wget" "-"
+test	Mostrar logs	2026-12-22T00:39:32.9092329Z frontend-1  | 172.18.0.1 - - [22/Dec/2026:00:39:32 +0000] "GET /health HTTP/1.1" 200 52 "-" "curl/8.18.0" "-"
+test	Mostrar logs	2026-12-22T00:39:32.9092960Z frontend-1  | 172.18.0.1 - - [22/Dec/2026:00:39:32 +0000] "GET /api/documentos HTTP/1.1" 200 506 "-" "curl/8.18.0" "-"
+test	Mostrar logs	2026-12-22T00:39:32.9093584Z api-1  | 127.0.0.1 - - [22/Dec/2026:00:39:21 +0000] "GET /health HTTP/1.1" 200 52 "-" "Python-urllib/3.12"
+test	Mostrar logs	2026-12-22T00:39:32.9094162Z api-1  | 127.0.0.1 - - [22/Dec/2026:00:39:31 +0000] "GET /health HTTP/1.1" 200 52 "-" "Python-urllib/3.12"
+test	Mostrar logs	2026-12-22T00:39:32.9094709Z api-1  | 172.18.0.3 - - [22/Dec/2026:00:39:32 +0000] "GET /health HTTP/1.1" 200 52 "-" "curl/8.18.0"
+test	Mostrar logs	2026-12-22T00:39:32.9095268Z api-1  | 172.18.0.3 - - [22/Dec/2026:00:39:32 +0000] "GET /api/documentos HTTP/1.1" 200 506 "-" "curl/8.18.0"
+test	Detener	﻿2026-12-22T00:39:32.9165553Z ##[group]Run docker compose down
+test	Detener	2026-12-22T00:39:32.9165883Z ^[[36;1mdocker compose down^[[0m
+test	Detener	2026-12-22T00:39:32.9202832Z shell: /usr/bin/bash -e {0}
+test	Detener	2026-12-22T00:39:32.9203100Z ##[endgroup]
+test	Detener	2026-12-22T00:39:32.9953298Z  Container s6-proyecto-devops-frontend-1 Stopping 
+test	Detener	2026-12-22T00:39:33.1177411Z  Container s6-proyecto-devops-frontend-1 Stopped 
+test	Detener	2026-12-22T00:39:33.1178428Z  Container s6-proyecto-devops-frontend-1 Removing 
+test	Detener	2026-12-22T00:39:33.1268488Z  Container s6-proyecto-devops-frontend-1 Removed 
+test	Detener	2026-12-22T00:39:33.1269286Z  Container s6-proyecto-devops-api-1 Stopping 
+test	Detener	2026-12-22T00:39:33.4278172Z  Container s6-proyecto-devops-api-1 Stopped 
+test	Detener	2026-12-22T00:39:33.4279120Z  Container s6-proyecto-devops-api-1 Removing 
+test	Detener	2026-12-22T00:39:33.4373965Z  Container s6-proyecto-devops-api-1 Removed 
+test	Detener	2026-12-22T00:39:33.4381225Z  Network s6-proyecto-devops_interna Removing 
+test	Detener	2026-12-22T00:39:33.4949497Z  Network s6-proyecto-devops_interna Removed 
+test	Post Run actions/checkout@v4	﻿2026-12-22T00:39:33.5127162Z Post job cleanup.
+test	Post Run actions/checkout@v4	2026-12-22T00:39:33.5983661Z [command]/usr/bin/git version
+test	Post Run actions/checkout@v4	2026-12-22T00:39:33.6029402Z git version 2.56.1
+test	Post Run actions/checkout@v4	2026-12-22T00:39:33.6089668Z Temporarily overriding HOME='/home/runner/work/_temp/849e504a-0a5d-4920-a881-a17366cc1d2e' before making global git config changes
+test	Post Run actions/checkout@v4	2026-12-22T00:39:33.6091360Z Adding repository directory to the temporary git global config as a safe directory
+test	Post Run actions/checkout@v4	2026-12-22T00:39:33.6095657Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/s6-proyecto-devops/s6-proyecto-devops
+test	Post Run actions/checkout@v4	2026-12-22T00:39:33.6137373Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test	Post Run actions/checkout@v4	2026-12-22T00:39:33.6173986Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test	Post Run actions/checkout@v4	2026-12-22T00:39:33.6511377Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test	Post Run actions/checkout@v4	2026-12-22T00:39:33.6546509Z http.https://github.com/.extraheader
+test	Post Run actions/checkout@v4	2026-12-22T00:39:33.6555567Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+test	Post Run actions/checkout@v4	2026-12-22T00:39:33.6607735Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test	Post Run actions/checkout@v4	2026-12-22T00:39:33.6955208Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test	Post Run actions/checkout@v4	2026-12-22T00:39:33.6998449Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test	Complete job	﻿2026-12-22T00:39:33.7432537Z Cleaning up orphan processes
+test	Complete job	2026-12-22T00:39:33.7884298Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+deploy-simulado	Set up job	﻿2026-12-22T00:39:43.6077685Z Current runner version: '2.338.2'
+deploy-simulado	Set up job	2026-12-22T00:39:43.6115770Z ##[group]Runner Image Provisioner
+deploy-simulado	Set up job	2026-12-22T00:39:43.6117222Z Hosted Compute Agent
+deploy-simulado	Set up job	2026-12-22T00:39:43.6118286Z Version: 20261207.648
+deploy-simulado	Set up job	2026-12-22T00:39:43.6119716Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+deploy-simulado	Set up job	2026-12-22T00:39:43.6121053Z Build Date: 2026-12-07T12:11:09Z
+deploy-simulado	Set up job	2026-12-22T00:39:43.6122309Z Worker ID: {d5f4f00f-d9f5-492e-8066-8b6f1893128c}
+deploy-simulado	Set up job	2026-12-22T00:39:43.6123562Z Region: eastus
+deploy-simulado	Set up job	2026-12-22T00:39:43.6124471Z Cloud: Azure
+deploy-simulado	Set up job	2026-12-22T00:39:43.6125499Z ##[endgroup]
+deploy-simulado	Set up job	2026-12-22T00:39:43.6127967Z ##[group]Operating System
+deploy-simulado	Set up job	2026-12-22T00:39:43.6129388Z Ubuntu
+deploy-simulado	Set up job	2026-12-22T00:39:43.6130307Z 26.04.1
+deploy-simulado	Set up job	2026-12-22T00:39:43.6131155Z LTS
+deploy-simulado	Set up job	2026-12-22T00:39:43.6132180Z ##[endgroup]
+deploy-simulado	Set up job	2026-12-22T00:39:43.6133222Z ##[group]Runner Image
+deploy-simulado	Set up job	2026-12-22T00:39:43.6134376Z Image: ubuntu-26.04
+deploy-simulado	Set up job	2026-12-22T00:39:43.6135370Z Version: 20261214.36.1
+deploy-simulado	Set up job	2026-12-22T00:39:43.6137366Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+deploy-simulado	Set up job	2026-12-22T00:39:43.6140719Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+deploy-simulado	Set up job	2026-12-22T00:39:43.6142444Z ##[endgroup]
+deploy-simulado	Set up job	2026-12-22T00:39:43.6144477Z ##[group]GITHUB_TOKEN Permissions
+deploy-simulado	Set up job	2026-12-22T00:39:43.6147274Z Contents: read
+deploy-simulado	Set up job	2026-12-22T00:39:43.6148408Z Metadata: read
+deploy-simulado	Set up job	2026-12-22T00:39:43.6149602Z ##[endgroup]
+deploy-simulado	Set up job	2026-12-22T00:39:43.6152597Z Secret source: Actions
+deploy-simulado	Set up job	2026-12-22T00:39:43.6154296Z Cache mode: write
+deploy-simulado	Set up job	2026-12-22T00:39:43.6155525Z Prepare workflow directory
+deploy-simulado	Set up job	2026-12-22T00:39:43.6650341Z Prepare all required actions
+deploy-simulado	Set up job	2026-12-22T00:39:43.6756617Z Getting action download info
+deploy-simulado	Set up job	2026-12-22T00:39:43.9430826Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+deploy-simulado	Set up job	2026-12-22T00:39:44.1530511Z Complete job name: deploy-simulado
+deploy-simulado	Run actions/checkout@v4	﻿2026-12-22T00:39:44.2391411Z ##[group]Run actions/checkout@v4
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2392308Z with:
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2392812Z   repository: kamenemak/s6-proyecto-devops
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2396848Z   token: ***
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2397294Z   ssh-strict: true
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2397758Z   ssh-user: git
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2398222Z   persist-credentials: true
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2398730Z   clean: true
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2399366Z   sparse-checkout-cone-mode: true
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2399915Z   fetch-depth: 1
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2400361Z   fetch-tags: false
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2400818Z   show-progress: true
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2401277Z   lfs: false
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2401705Z   submodules: false
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2402164Z   set-safe-directory: true
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2402687Z   allow-unsafe-pr-checkout: false
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.2403471Z ##[endgroup]
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3431088Z Syncing repository: kamenemak/s6-proyecto-devops
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3434098Z ##[group]Getting Git version info
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3435459Z Working directory is '/home/runner/work/s6-proyecto-devops/s6-proyecto-devops'
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3437678Z [command]/usr/bin/git version
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3466868Z git version 2.56.1
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3490648Z ##[endgroup]
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3504661Z Temporarily overriding HOME='/home/runner/work/_temp/16a8c35a-ec96-4183-9e37-153f0d9a05fb' before making global git config changes
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3506964Z Adding repository directory to the temporary git global config as a safe directory
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3509963Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/s6-proyecto-devops/s6-proyecto-devops
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3593055Z Deleting the contents of '/home/runner/work/s6-proyecto-devops/s6-proyecto-devops'
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3597275Z ##[group]Initializing the repository
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3603086Z [command]/usr/bin/git init /home/runner/work/s6-proyecto-devops/s6-proyecto-devops
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3752918Z hint: Using 'master' as the name for the initial branch. This default branch name
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3754264Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3756837Z hint: to use in all of your new repositories, which will suppress this warning,
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3759408Z hint: call:
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3760540Z hint:
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3761689Z hint: 	git config --global init.defaultBranch <name>
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3762929Z hint:
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3764398Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3766530Z hint: 'development'. The just-created branch can be renamed via this command:
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3767993Z hint:
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3769082Z hint: 	git branch -m <name>
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3769844Z hint:
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3770642Z hint: Disable this message with "git config set advice.defaultBranchName false"
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3790473Z Initialized empty Git repository in /home/runner/work/s6-proyecto-devops/s6-proyecto-devops/.git/
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3803656Z [command]/usr/bin/git remote add origin https://github.com/kamenemak/s6-proyecto-devops
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3887244Z ##[endgroup]
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3888467Z ##[group]Disabling automatic garbage collection
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3891002Z [command]/usr/bin/git config --local gc.auto 0
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3926742Z ##[endgroup]
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3927958Z ##[group]Setting up auth
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3933648Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.3979365Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.4503765Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.4541598Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.4812556Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.4846145Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.5118636Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.5158414Z ##[endgroup]
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.5159827Z ##[group]Fetching the repository
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.5169029Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +439d0a87d9b7c66392525e78bba838a0aec56b1e:refs/remotes/pull/1/merge
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.6919762Z From https://github.com/kamenemak/s6-proyecto-devops
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.6921629Z  * [new ref]         439d0a87d9b7c66392525e78bba838a0aec56b1e -> pull/1/merge
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.6926615Z ##[endgroup]
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.6928247Z ##[group]Determining the checkout info
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.6930837Z ##[endgroup]
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.6937040Z [command]/usr/bin/git sparse-checkout disable
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.6996562Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7031404Z ##[group]Checking out the ref
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7035511Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/1/merge
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7100530Z Note: switching to 'refs/remotes/pull/1/merge'.
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7101499Z 
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7102239Z You are in 'detached HEAD' state. You can look around, make experimental
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7103689Z changes and commit them, and you can discard any commits you make in this
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7104742Z state without impacting any branches by switching back to a branch.
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7105323Z 
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7105738Z If you want to create a new branch to retain commits you create, you may
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7106661Z do so (now or later) by using -c with the switch command. Example:
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7107235Z 
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7107502Z   git switch -c <new-branch-name>
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7107897Z 
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7108925Z Or undo this operation with:
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7109703Z 
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7110149Z   git switch -
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7110836Z 
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7111718Z Turn off this advice by setting config variable advice.detachedHead to false
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7112983Z 
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7114315Z HEAD is now at 439d0a8 Merge b8ede86c4312a27ec1079c1aba39ecc6a965f019 into 6c08f3d984c93f593a7296dee690652997982d9e
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7118374Z ##[endgroup]
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7163836Z [command]/usr/bin/git log -1 --format=%H
+deploy-simulado	Run actions/checkout@v4	2026-12-22T00:39:44.7188743Z 439d0a87d9b7c66392525e78bba838a0aec56b1e
+deploy-simulado	Simular despliegue (no publica en servidores externos)	﻿2026-12-22T00:39:44.7429554Z ##[group]Run echo "Se ejecutaría: docker compose up -d --build --wait"
+deploy-simulado	Simular despliegue (no publica en servidores externos)	2026-12-22T00:39:44.7430715Z ^[[36;1mecho "Se ejecutaría: docker compose up -d --build --wait"^[[0m
+deploy-simulado	Simular despliegue (no publica en servidores externos)	2026-12-22T00:39:44.7431566Z ^[[36;1mecho "Commit a desplegar: $GITHUB_SHA"^[[0m
+deploy-simulado	Simular despliegue (no publica en servidores externos)	2026-12-22T00:39:44.7432248Z ^[[36;1mdocker compose config --services^[[0m
+deploy-simulado	Simular despliegue (no publica en servidores externos)	2026-12-22T00:39:44.7472994Z shell: /usr/bin/bash -e {0}
+deploy-simulado	Simular despliegue (no publica en servidores externos)	2026-12-22T00:39:44.7473636Z ##[endgroup]
+deploy-simulado	Simular despliegue (no publica en servidores externos)	2026-12-22T00:39:44.7557982Z Se ejecutaría: docker compose up -d --build --wait
+deploy-simulado	Simular despliegue (no publica en servidores externos)	2026-12-22T00:39:44.7559767Z Commit a desplegar: 439d0a87d9b7c66392525e78bba838a0aec56b1e
+deploy-simulado	Simular despliegue (no publica en servidores externos)	2026-12-22T00:39:44.9946697Z api
+deploy-simulado	Simular despliegue (no publica en servidores externos)	2026-12-22T00:39:44.9947683Z frontend
+deploy-simulado	Post Run actions/checkout@v4	﻿2026-12-22T00:39:45.0274049Z Post job cleanup.
+deploy-simulado	Post Run actions/checkout@v4	2026-12-22T00:39:45.1330608Z [command]/usr/bin/git version
+deploy-simulado	Post Run actions/checkout@v4	2026-12-22T00:39:45.1380472Z git version 2.56.1
+deploy-simulado	Post Run actions/checkout@v4	2026-12-22T00:39:45.1416203Z Temporarily overriding HOME='/home/runner/work/_temp/5e2b5f6a-eda9-49a8-a8dd-c6cc94a8fcc1' before making global git config changes
+deploy-simulado	Post Run actions/checkout@v4	2026-12-22T00:39:45.1422249Z Adding repository directory to the temporary git global config as a safe directory
+deploy-simulado	Post Run actions/checkout@v4	2026-12-22T00:39:45.1427109Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/s6-proyecto-devops/s6-proyecto-devops
+deploy-simulado	Post Run actions/checkout@v4	2026-12-22T00:39:45.1478313Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+deploy-simulado	Post Run actions/checkout@v4	2026-12-22T00:39:45.1521960Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+deploy-simulado	Post Run actions/checkout@v4	2026-12-22T00:39:45.1863190Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+deploy-simulado	Post Run actions/checkout@v4	2026-12-22T00:39:45.1916837Z http.https://github.com/.extraheader
+deploy-simulado	Post Run actions/checkout@v4	2026-12-22T00:39:45.1934224Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+deploy-simulado	Post Run actions/checkout@v4	2026-12-22T00:39:45.1986333Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+deploy-simulado	Post Run actions/checkout@v4	2026-12-22T00:39:45.2326430Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+deploy-simulado	Post Run actions/checkout@v4	2026-12-22T00:39:45.2372678Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+deploy-simulado	Complete job	﻿2026-12-22T00:39:45.2838208Z Cleaning up orphan processes
+deploy-simulado	Complete job	2026-12-22T00:39:45.3455763Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

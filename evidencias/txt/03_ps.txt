@@ -1,0 +1,6 @@
+$ docker compose ps
+NAME                            IMAGE                     COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+s6-proyecto-devops-api-1        catalogo-api:1.0.0        "gunicorn --bind 0.0…"   api        23 seconds ago   Up 21 seconds (healthy)   5000/tcp
+s6-proyecto-devops-frontend-1   catalogo-frontend:1.0.0   "/docker-entrypoint.…"   frontend   22 seconds ago   Up 11 seconds (healthy)   0.0.0.0:8090->80/tcp, [::]:8090->80/tcp
+[codigo de salida: 0]
+

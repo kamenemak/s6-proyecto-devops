@@ -1,0 +1,137 @@
+test	Pruebas unitarias de la API	﻿2026-12-22T00:36:38.4070123Z ##[group]Run docker compose run --rm --build --no-deps api python -m unittest discover -s tests -v
+test	Pruebas unitarias de la API	2026-12-22T00:36:38.4071729Z ^[[36;1mdocker compose run --rm --build --no-deps api python -m unittest discover -s tests -v^[[0m
+test	Pruebas unitarias de la API	2026-12-22T00:36:38.4102253Z shell: /usr/bin/bash -e {0}
+test	Pruebas unitarias de la API	2026-12-22T00:36:38.4103137Z ##[endgroup]
+test	Pruebas unitarias de la API	2026-12-22T00:36:38.7027689Z  Network s6-proyecto-devops_interna Creating 
+test	Pruebas unitarias de la API	2026-12-22T00:36:38.7883409Z  Network s6-proyecto-devops_interna Created 
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.0308602Z  Image catalogo-api:1.0.0 Building 
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.0940991Z #1 [internal] load local bake definitions
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.2092648Z #1 reading from stdin 576B done
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.2094486Z #1 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.3773978Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.3775634Z #2 [internal] load build definition from Dockerfile
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.3777808Z #2 transferring dockerfile: 650B done
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.3779515Z #2 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.3780213Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.3781185Z #3 [auth] library/python:pull token for registry-1.docker.io
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.5279246Z #3 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.5280108Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.5280977Z #4 [internal] load metadata for docker.io/library/python:3.12-slim
+test	Pruebas unitarias de la API	2026-12-22T00:36:39.9466755Z #4 DONE 0.7s
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.0858022Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.0860047Z #5 [internal] load .dockerignore
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.0862502Z #5 transferring context: 64B done
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.0864563Z #5 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.0865706Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.0866680Z #6 [internal] load build context
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.0868657Z #6 transferring context: 2.24kB done
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.0870739Z #6 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.0871725Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.0874258Z #7 [1/7] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.0879852Z #7 resolve docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14 0.0s done
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.0885055Z #7 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.1s done
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.1864332Z #7 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 2.10MB / 12.13MB 0.2s
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.1876558Z #7 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0B / 1.25MB 0.2s
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.1885504Z #7 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.2s
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.3059138Z #7 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 0.3s done
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.4850314Z #7 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 0.3s done
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.4851605Z #7 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 19.92MB / 29.93MB 0.3s
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.4852437Z #7 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.5s
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.6777182Z #7 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 0.5s done
+test	Pruebas unitarias de la API	2026-12-22T00:36:40.6778718Z #7 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.1093183Z #7 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.6s done
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.1094159Z #7 DONE 1.1s
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.3139660Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.3141783Z #7 [1/7] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.3142947Z #7 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.3144410Z #7 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.4200857Z #7 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.3s done
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.4201637Z #7 DONE 1.4s
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.5794167Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.5795126Z #7 [1/7] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.5796348Z #7 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.5797129Z #7 DONE 1.5s
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.5797369Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:41.5797562Z #8 [2/7] WORKDIR /app
+test	Pruebas unitarias de la API	2026-12-22T00:36:45.8500682Z #8 DONE 4.4s
+test	Pruebas unitarias de la API	2026-12-22T00:36:46.0201068Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:46.0202630Z #9 [3/7] COPY requirements.txt .
+test	Pruebas unitarias de la API	2026-12-22T00:36:46.0203263Z #9 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:36:46.0203648Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:46.0204063Z #10 [4/7] RUN pip install --no-cache-dir -r requirements.txt
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.3677810Z #10 1.498 Collecting flask==3.1.3 (from -r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.4682762Z #10 1.562   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.4683695Z #10 1.588 Collecting gunicorn==27.0.1 (from -r requirements.txt (line 2))
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.4685770Z #10 1.599   Downloading gunicorn-27.0.1-py3-none-any.whl.metadata (5.6 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.5840119Z #10 1.619 Collecting blinker>=1.9.0 (from flask==3.1.3->-r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.5841460Z #10 1.630   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.5842354Z #10 1.653 Collecting click>=8.1.3 (from flask==3.1.3->-r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.5843138Z #10 1.665   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.5843968Z #10 1.682 Collecting itsdangerous>=2.2.0 (from flask==3.1.3->-r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.5845102Z #10 1.694   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.5845851Z #10 1.715 Collecting jinja2>=3.1.2 (from flask==3.1.3->-r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.6950086Z #10 1.729   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.6951084Z #10 1.790 Collecting markupsafe>=2.1.1 (from flask==3.1.3->-r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.6952002Z #10 1.801   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.6952750Z #10 1.826 Collecting werkzeug>=3.1.0 (from flask==3.1.3->-r requirements.txt (line 1))
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.8055525Z #10 1.837   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.8056693Z #10 1.856 Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.8057214Z #10 1.880 Downloading gunicorn-27.0.1-py3-none-any.whl (263 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.8057746Z #10 1.902 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.8058208Z #10 1.913 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.8058687Z #10 1.925 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.8059209Z #10 1.936 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.9996668Z #10 1.949 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.9997959Z #10 1.961 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+test	Pruebas unitarias de la API	2026-12-22T00:36:47.9999125Z #10 1.980 Installing collected packages: markupsafe, itsdangerous, gunicorn, click, blinker, werkzeug, jinja2, flask
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.3627295Z #10 2.493 Successfully installed blinker-1.9.0 click-8.5.1 flask-3.1.3 gunicorn-27.0.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 werkzeug-3.1.9
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.6025413Z #10 2.493 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.6027334Z #10 2.583 
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.6027942Z #10 2.583 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.6028901Z #10 2.583 [notice] To update, run: pip install --upgrade pip
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.6514911Z #10 DONE 2.8s
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.8414957Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.8416095Z #11 [5/7] COPY src/ ./src/
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.8417009Z #11 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.8417221Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.8417356Z #12 [6/7] COPY tests/ ./tests/
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.8417681Z #12 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.8417938Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.8418160Z #13 [7/7] RUN useradd --system --no-create-home apiuser
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.8418607Z #13 DONE 0.1s
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.9971704Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.9973092Z #14 exporting to image
+test	Pruebas unitarias de la API	2026-12-22T00:36:48.9973540Z #14 exporting layers
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.5525942Z #14 exporting layers 0.7s done
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.7420126Z #14 exporting manifest sha256:84a7e343caa9e22015c5efca8bad295a1c6cb9ae753c5776cc40ee19089676f2 done
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.7421158Z #14 exporting config sha256:bd981dc2b9a781a8f62541978d34949f5a6c8c6cc16e0a8dda830622b5e88089 done
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.7421959Z #14 exporting attestation manifest sha256:563795848c278b88d66746529295cf65a0bdbfb605bce8d890442c4a029115fe 0.0s done
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.7422800Z #14 exporting manifest list sha256:ee3db96a33378c0d8dfd14c714e8c132b15270be13ea80267498a8b6fdbab5aa done
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.7423409Z #14 naming to docker.io/library/catalogo-api:1.0.0 done
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.7423870Z #14 unpacking to docker.io/library/catalogo-api:1.0.0
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.7750807Z #14 unpacking to docker.io/library/catalogo-api:1.0.0 0.2s done
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.8712009Z  Image catalogo-api:1.0.0 Built 
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.8712648Z #14 DONE 1.0s
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.8712871Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.8713026Z #15 resolving provenance for metadata file
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.8713476Z #15 DONE 0.0s
+test	Pruebas unitarias de la API	2026-12-22T00:36:49.8721883Z  Container s6-proyecto-devops-api-run-32647e271f6e Creating 
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.0241794Z  Container s6-proyecto-devops-api-run-32647e271f6e Created 
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4072645Z test_documentos (test_app.CatalogoTest.test_documentos) ... ok
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4080778Z test_filtro_por_categoria (test_app.CatalogoTest.test_filtro_por_categoria) ... FAIL
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4084999Z test_health (test_app.CatalogoTest.test_health) ... ok
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4085866Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4087356Z ======================================================================
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4088620Z FAIL: test_filtro_por_categoria (test_app.CatalogoTest.test_filtro_por_categoria)
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4089845Z ----------------------------------------------------------------------
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4090880Z Traceback (most recent call last):
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4091793Z   File "/app/tests/test_app.py", line 23, in test_filtro_por_categoria
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4092833Z     self.assertEqual(datos["total"], 3)
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4093599Z AssertionError: 2 != 3
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4093955Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4094365Z ----------------------------------------------------------------------
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4095273Z Ran 3 tests in 0.028s
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4095668Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.4095896Z FAILED (failures=1)
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.5211856Z 
+test	Pruebas unitarias de la API	2026-12-22T00:36:50.5258441Z ##[error]Process completed with exit code 1.

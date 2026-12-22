@@ -1,0 +1,112 @@
+$ docker compose --progress plain up -d --build --wait
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.11kB 0.0s done
+#1 DONE 0.0s
+
+#2 [frontend internal] load build definition from Dockerfile
+#2 transferring dockerfile: 183B done
+#2 DONE 0.0s
+
+#3 [api internal] load build definition from Dockerfile
+#3 transferring dockerfile: 650B done
+#3 DONE 0.0s
+
+#4 [frontend internal] load metadata for docker.io/library/nginx:alpine
+#4 DONE 0.1s
+
+#5 [frontend internal] load .dockerignore
+#5 transferring context: 45B done
+#5 DONE 0.0s
+
+#6 [frontend internal] load build context
+#6 transferring context: 123B done
+#6 DONE 0.0s
+
+#7 [frontend 1/2] FROM docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+#7 resolve docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+#7 resolve docker.io/library/nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8 0.0s done
+#7 DONE 0.0s
+
+#8 [frontend 2/2] COPY src/ /usr/share/nginx/html/
+#8 CACHED
+
+#9 [frontend] exporting to image
+#9 exporting layers done
+#9 exporting manifest sha256:74b01850c82e3d1a184c8c1412aed01cce0f7f7aaf5db900cc54db4613d05c32 done
+#9 exporting config sha256:2775f57142d900bd3b8c831125b361d6b3d44899da398a37df346389427fe9ac done
+#9 exporting attestation manifest sha256:8ad4e6b8fa56d5e68c85dfa694d52e586d775262a5353eed115447996933ad33 0.0s done
+#9 exporting manifest list sha256:8db53c801194d91e96a49c47244ab164f6698c10203d6ada2bda40d4eaf402d8 0.0s done
+#9 naming to docker.io/library/catalogo-frontend:1.0.0 done
+#9 unpacking to docker.io/library/catalogo-frontend:1.0.0 done
+#9 DONE 0.1s
+
+#10 [api internal] load metadata for docker.io/library/python:3.12-slim
+#10 ...
+
+#11 [frontend] resolving provenance for metadata file
+#11 DONE 0.0s
+
+#10 [api internal] load metadata for docker.io/library/python:3.12-slim
+#10 DONE 0.6s
+
+#12 [api internal] load .dockerignore
+#12 transferring context: 64B done
+#12 DONE 0.0s
+
+#13 [api 1/7] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+#13 resolve docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14 0.0s done
+#13 DONE 0.0s
+
+#14 [api internal] load build context
+#14 transferring context: 152B done
+#14 DONE 0.0s
+
+#15 [api 2/7] WORKDIR /app
+#15 CACHED
+
+#16 [api 3/7] COPY requirements.txt .
+#16 CACHED
+
+#17 [api 5/7] COPY src/ ./src/
+#17 CACHED
+
+#18 [api 6/7] COPY tests/ ./tests/
+#18 CACHED
+
+#19 [api 4/7] RUN pip install --no-cache-dir -r requirements.txt
+#19 CACHED
+
+#20 [api 7/7] RUN useradd --system --no-create-home apiuser
+#20 CACHED
+
+#21 [api] exporting to image
+#21 exporting layers done
+#21 exporting manifest sha256:2cbf825af4790262ba07f17b53d09e62fb317a0a073e06856d793c682d592af7 0.0s done
+#21 exporting config sha256:d83ae07829815b6f9a41b93e8fbd9c0b6ba1118c5616540b45640afbdae3f482 0.0s done
+#21 exporting attestation manifest sha256:1bd3c7a68aee458ee9fe503e2a5acaed9d8f53f579a6ec47205c7068e284c653 0.0s done
+#21 exporting manifest list sha256:60ba6b6e348eece5eb1782d707439d496c4059b5a4a24df18b2e1eeb770bd9e8
+#21 exporting manifest list sha256:60ba6b6e348eece5eb1782d707439d496c4059b5a4a24df18b2e1eeb770bd9e8 done
+#21 naming to docker.io/library/catalogo-api:1.0.0 done
+#21 unpacking to docker.io/library/catalogo-api:1.0.0 done
+#21 DONE 0.1s
+
+#22 [api] resolving provenance for metadata file
+#22 DONE 0.0s
+ catalogo-frontend:1.0.0  Built
+ catalogo-api:1.0.0  Built
+ Container s6-proyecto-devops-api-1  Recreate
+ Container s6-proyecto-devops-api-1  Recreated
+ Container s6-proyecto-devops-frontend-1  Recreate
+ Container s6-proyecto-devops-frontend-1  Recreated
+ Container s6-proyecto-devops-api-1  Starting
+ Container s6-proyecto-devops-api-1  Started
+ Container s6-proyecto-devops-api-1  Waiting
+ Container s6-proyecto-devops-api-1  Healthy
+ Container s6-proyecto-devops-frontend-1  Starting
+ Container s6-proyecto-devops-frontend-1  Started
+ Container s6-proyecto-devops-api-1  Waiting
+ Container s6-proyecto-devops-frontend-1  Waiting
+ Container s6-proyecto-devops-api-1  Healthy
+ Container s6-proyecto-devops-frontend-1  Healthy
+[codigo de salida: 0]
+
