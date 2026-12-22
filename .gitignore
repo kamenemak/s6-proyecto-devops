@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.log
+*.pem
+*.key
+.vscode/
+Thumbs.db
+.DS_Store
