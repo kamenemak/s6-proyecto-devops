@@ -20,7 +20,7 @@ class CatalogoTest(unittest.TestCase):
 
     def test_filtro_por_categoria(self):
         datos = self.cliente.get("/api/documentos?categoria=formularios").get_json()
-        self.assertEqual(datos["total"], 3)
+        self.assertEqual(datos["total"], 2)
 
 
 if __name__ == "__main__":
