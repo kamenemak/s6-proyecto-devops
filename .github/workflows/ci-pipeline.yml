@@ -1,0 +1,53 @@
+name: ci-pipeline
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar que no se versione .env
+        run: test -z "$(git ls-files .env)"
+      - name: Validar compose.yaml
+        run: docker compose config
+  build:
+    needs: validar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construir imágenes
+        run: docker compose build
+  test:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pruebas unitarias de la API
+        run: docker compose run --rm --build --no-deps api python -m unittest discover -s tests -v
+      - name: Levantar la solución
+        run: docker compose up -d --build --wait
+      - name: Probar /health a través de Nginx
+        run: curl --fail http://localhost:8080/health
+      - name: Probar /api/documentos a través de Nginx
+        run: curl --fail http://localhost:8080/api/documentos
+      - name: Mostrar logs
+        if: always()
+        run: docker compose logs
+      - name: Detener
+        if: always()
+        run: docker compose down
+  deploy-simulado:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Simular despliegue (no publica en servidores externos)
+        run: |
+          echo "Se ejecutaría: docker compose up -d --build --wait"
+          echo "Commit a desplegar: $GITHUB_SHA"
+          docker compose config --services
